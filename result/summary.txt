@@ -1,0 +1,65 @@
+LSR5 Evidence Map
+
+
+1463 studies included 
+
+
+-Number of factors studied: 1058
+
+
+-Number of outcomes studied: 181
+
+
+-Range of publication years: (1982.0, 2025.0)
+
+
+-Number of studies measuring each factor category:
+
+Blood Markers: 34
+Brain Characteristics: 266
+Communication: 6
+Demographics: 1020
+Functioning and Quality of Life: 354
+Genetic: 147
+Inflammation and Immune System: 96
+Internal and Subjective Processes: 53
+Metabolic: 137
+Other Biomarkers: 36
+Physical Health: 78
+Psychopathology: 993
+Signalling Molecules: 86
+Social: 115
+Stressful Life Events: 34
+Substance Use: 230
+Treatment Characteristics: 565
+
+-Number of studies measuring each outcome category:
+
+Abstraction: 47
+Attention and Vigilance: 755
+Cognitive Performance: 489
+Comprehension and Fluency: 436
+Executive Function: 631
+IQ: 465
+Learning: 397
+Memory: 1049
+Motor Outcomes: 199
+Perception: 40
+Processing: 579
+Reasoning/Problem Solving: 264
+Social Cognition: 338
+Spatial Outcomes: 117
+Verbal Outcomes: 75
+Visual Outcomes: 94
+-Mean number of factors measured by each study: 3.0
+
+-Median number of factors measured by each study: 3
+
+-Range of number of factors measured by each study: 1 to 8
+
+
+-Mean number of outcomes measured by each study: 4
+
+-Median number of outcomes measured by each study: 4
+
+-Range of number of outcomes measured by each study: 1 to 11

@@ -1,0 +1,1303 @@
+column,column_0
+short_title,0
+Factors\Blood Markers,34
+Factors\Brain Characteristics,266
+Factors\Communication,6
+Factors\Demographics,1020
+Factors\Functioning and Quality of Life,354
+Factors\Genetic,147
+Factors\Inflammation and Immune System,96
+Factors\Internal and Subjective Processes,53
+Factors\Metabolic,137
+Factors\Other Biomarkers,36
+Factors\Physical Health,78
+Factors\Psychopathology,993
+Factors\Signalling Molecules,86
+Factors\Social,115
+Factors\Stressful Life Events,34
+Factors\Substance Use,230
+Factors\Treatment Characteristics,565
+Cognitive Outcomes\Abstraction,47
+Cognitive Outcomes\Attention and Vigilance,755
+Cognitive Outcomes\Cognitive Performance ,489
+Cognitive Outcomes\Comprehension and Fluency,436
+Cognitive Outcomes\Executive Function,631
+Cognitive Outcomes\IQ,465
+Cognitive Outcomes\Learning,397
+Cognitive Outcomes\Memory,1049
+Cognitive Outcomes\Motor Outcomes,199
+Cognitive Outcomes\Perception,40
+Cognitive Outcomes\Processing,579
+Cognitive Outcomes\Reasoning/Problem Solving,264
+Cognitive Outcomes\Social Cognition,338
+Cognitive Outcomes\Spatial Outcomes,117
+Cognitive Outcomes\Verbal Outcomes,75
+Cognitive Outcomes\Visual Outcomes,94
+Study and Sample\Study Methodology\Case-Control,404
+Study and Sample\Study Methodology\Cross-Sectional,796
+Study and Sample\Study Methodology\Prospective Cohort ,319
+Study and Sample\Study Methodology\Retrospective Cohort,51
+Study and Sample\Condition \First Episode Psychosis,227
+Study and Sample\Condition \Psychosis,61
+Study and Sample\Condition \Schizoaffective,338
+Study and Sample\Condition \Schizophrenia,1318
+Study and Sample\Condition \Schizophrenia Spectrum,294
+Study and Sample\Condition \Schizophreniform,116
+Study and Sample\Control Group\Healthy Control,865
+Study and Sample\Control Group\Other Clinical Controls,237
+Study and Sample\Sample Size\n of Participants (Psychosis),1463
+Factors\Other Biomarkers\Intestinal Mycobiota,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid),2
+Factors\Other Biomarkers\Microbiome,7
+Factors\Other Biomarkers\Neurodegeneration/Exosomes,6
+Factors\Other Biomarkers\Oxidation,23
+Factors\Blood Markers\Metabolites (Serum),6
+Factors\Blood Markers\Vitamin Levels,11
+Factors\Blood Markers\Bilirubin Levels,2
+Factors\Blood Markers\Complete Blood Count (CBC),1
+Factors\Blood Markers\C-Terminal Cross-Linking Telopeptide Of Type I Collagen (CTX),1
+Factors\Blood Markers\Eicosapentaenoic Acid (EPA),1
+Factors\Blood Markers\Erythrocyte Membrane Fatty Acid Levels,1
+Factors\Blood Markers\Homocysteine Levels,5
+Factors\Blood Markers\Hyperhomocysteinemia,1
+Factors\Blood Markers\Maternal Hemogblobin (Hb),1
+Factors\Blood Markers\Neutrophil Gelatinase-Associated Lipocalin (NGAL),2
+Factors\Blood Markers\Osteocalcin (OCN),1
+Factors\Blood Markers\Osteopontin (OPN) ,1
+Factors\Blood Markers\Oxy-Hemoglobin (Oxy-Hb),3
+Factors\Blood Markers\Plasma Pentosidine,1
+Factors\Blood Markers\Procollagen Type I N-Terminal Propeptide (PINP),1
+Factors\Blood Markers\Sex Hormone Binding Globulin (SHBG),1
+Factors\Blood Markers\Telomere Length,3
+Factors\Brain Characteristics\Brain Function,143
+Factors\Brain Characteristics\Brain Structure,143
+Factors\Communication\Communication Skills,4
+Factors\Demographics\Education,603
+Factors\Demographics\Family History,31
+Factors\Demographics\Parental Factors,63
+Factors\Demographics\Socioeconomic Status,72
+Factors\Demographics\Age,896
+Factors\Demographics\Ethnicity/Race,127
+Factors\Demographics\Gender/Sex,730
+Factors\Demographics\Mobile Phone Ownership,1
+Factors\Demographics\Religion,1
+Factors\Demographics\Urbanicity,6
+Factors\Functioning and Quality of Life\Daily Activity,20
+Factors\Functioning and Quality of Life\Disability,39
+Factors\Functioning and Quality of Life\Occupational Functioning,77
+Factors\Functioning and Quality of Life\Premorbid Adjustment,47
+Factors\Functioning and Quality of Life\Social Functioning,188
+Factors\Functioning and Quality of Life\Academic Functioning,7
+Factors\Functioning and Quality of Life\Everyday Functioning,20
+Factors\Functioning and Quality of Life\Financial Functioning,6
+Factors\Functioning and Quality of Life\Functional Impairment,4
+Factors\Functioning and Quality of Life\Global Functioning,102
+Factors\Functioning and Quality of Life\Independent Living,27
+Factors\Functioning and Quality of Life\Psychological Functioning,14
+Factors\Functioning and Quality of Life\Quality of Life,45
+Factors\Genetic\Gene Regulation,6
+Factors\Genetic\Genes,106
+Factors\Genetic\SNPs,81
+Factors\Genetic\Schizophrenia Polygenic Risk,24
+Factors\Genetic\Ultrarare Constrained Variants (URCVs),1
+Factors\Inflammation and Immune System\Immune Response and Antibodies,7
+Factors\Inflammation and Immune System\Immune System,10
+Factors\Inflammation and Immune System\Inflammation,68
+Factors\Inflammation and Immune System\Infection,24
+Factors\Internal and Subjective Processes\Coping Strategies,2
+Factors\Internal and Subjective Processes\Inhibitory Control,4
+Factors\Internal and Subjective Processes\Motivation,17
+Factors\Internal and Subjective Processes\Anomalous Self-Experience,1
+Factors\Internal and Subjective Processes\Anticipatory and Consummatory Pleasure,3
+Factors\Internal and Subjective Processes\Attributional Biases,2
+Factors\Internal and Subjective Processes\Defeatist Performance Beliefs,3
+Factors\Internal and Subjective Processes\Delay Discounting,2
+Factors\Internal and Subjective Processes\Effort Discounting,1
+Factors\Internal and Subjective Processes\Empathy,5
+Factors\Internal and Subjective Processes\External Regulation,1
+Factors\Internal and Subjective Processes\Fairness/Reciprocity Value,1
+Factors\Internal and Subjective Processes\Humour Perception,1
+Factors\Internal and Subjective Processes\Introjected Regulation,1
+Factors\Internal and Subjective Processes\Irony Understanding,1
+Factors\Internal and Subjective Processes\Loss Aversion,1
+Factors\Internal and Subjective Processes\Moral Competency,1
+Factors\Internal and Subjective Processes\Moral Judgement,1
+Factors\Internal and Subjective Processes\Negotiation Ability,1
+Factors\Internal and Subjective Processes\Nonturbulance,1
+Factors\Internal and Subjective Processes\Personality Traits,3
+Factors\Internal and Subjective Processes\Pleasantness and Arousal Ratings,2
+Factors\Internal and Subjective Processes\Resilience ,3
+Factors\Internal and Subjective Processes\Responsibility,1
+Factors\Internal and Subjective Processes\Risk Aversion,1
+Factors\Internal and Subjective Processes\Satisfaction with Life,1
+Factors\Internal and Subjective Processes\Self-Awareness,1
+Factors\Internal and Subjective Processes\Self-Depreciation,1
+Factors\Internal and Subjective Processes\Self-Efficacy,3
+Factors\Internal and Subjective Processes\Self-Esteem,4
+Factors\Internal and Subjective Processes\Self-Expectation of Goal Attainment,1
+Factors\Internal and Subjective Processes\Submissiveness/Persistence,1
+Factors\Metabolic\Blood Pressure,19
+Factors\Metabolic\Body Composition,121
+Factors\Metabolic\Diet,3
+Factors\Metabolic\Exercise,10
+Factors\Metabolic\Glucose-Insulin Homeostasis,33
+Factors\Metabolic\Lipid,30
+Factors\Metabolic\Metabolic Syndrome,12
+Factors\Physical Health\Obstetric Complications,9
+Factors\Physical Health\Olfactory,11
+Factors\Physical Health\Physical Comorbidity,49
+Factors\Physical Health\Sleep,12
+Factors\Physical Health\Fatigue,2
+Factors\Physical Health\Menopause,1
+Factors\Physical Health\Renal Function,1
+Factors\Physical Health\Sexual Activity,1
+Factors\Physical Health\Sun Exposure,1
+Factors\Psychopathology\Emotions,19
+Factors\Psychopathology\Illness Characteristics,549
+Factors\Psychopathology\Insight,66
+Factors\Psychopathology\Mood and Anxiety,179
+Factors\Psychopathology\Psychiatric Comorbidity,29
+Factors\Psychopathology\Social and Communication Difficulties,21
+Factors\Psychopathology\Suicidality/Self-Harm,28
+Factors\Psychopathology\Symptoms,756
+Factors\Psychopathology\Violent Behaviours,18
+Factors\Psychopathology\Cognitive Attentional Syndrome,1
+Factors\Psychopathology\Cognitive Endophenotypes,1
+Factors\Psychopathology\Impulsivity,1
+Factors\Psychopathology\Inter-Individual Variability,1
+Factors\Psychopathology\Internalised Stigma of Mental Illness,7
+Factors\Psychopathology\Jumping to Conclusions,4
+Factors\Psychopathology\Mental State Attribution,1
+Factors\Psychopathology\Mental Well-Being,3
+Factors\Signalling Molecules\Endocannabinoid system,2
+Factors\Signalling Molecules\Hormones,47
+Factors\Signalling Molecules\Neurotransmitter,51
+Factors\Signalling Molecules\Tryptophan Catabolites,7
+Factors\Social\Relationships,76
+"Factors\Social\Authority/Respect (Respect for Authority, Tradition, and Hierarchy)",1
+Factors\Social\Cohabiting with Children,2
+Factors\Social\Household Integration,2
+Factors\Social\In-Group Loyalty,1
+Factors\Social\Social Adjustment,8
+Factors\Social\Social Competence,5
+Factors\Social\Social Contacts,6
+Factors\Social\Social Desirability,2
+Factors\Social\Social Performance,6
+Factors\Social\Social Skills,10
+Factors\Social\Social Support,2
+Factors\Social\Social Quality of Life,7
+Factors\Stressful Life Events\ACEs,31
+Factors\Stressful Life Events\Childhood Issues,2
+Factors\Stressful Life Events\Lifetime Trauma,1
+Factors\Stressful Life Events\Political Violence,1
+Factors\Stressful Life Events\Recent Stressful Events,1
+Factors\Substance Use\Alcohol,70
+Factors\Substance Use\Cannabis,81
+Factors\Substance Use\Cocaine,7
+Factors\Substance Use\Tobacco,132
+Factors\Substance Use\Caffeine,4
+Factors\Substance Use\Polysubstance Use,6
+Factors\Substance Use\Stimulant Dependence,3
+Factors\Treatment Characteristics\Hospitalisation,105
+Factors\Treatment Characteristics\Medication,509
+Factors\Treatment Characteristics\Treatment Attitude,22
+Factors\Treatment Characteristics\Treatment History,18
+Factors\Treatment Characteristics\Decision Making Capacity,2
+Factors\Treatment Characteristics\Treatment Duration,2
+Factors\Treatment Characteristics\Treatment Initiation,1
+Cognitive Outcomes\Abstraction\Abstract Reasoning,6
+Cognitive Outcomes\Abstraction\Abstraction and Flexibility,11
+Cognitive Outcomes\Attention and Vigilance\Attention,614
+Cognitive Outcomes\Attention and Vigilance\Concentration,9
+Cognitive Outcomes\Attention and Vigilance\Vigilance,106
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries,275
+Cognitive Outcomes\Cognitive Performance \Cognitive Impairment Batteries,105
+Cognitive Outcomes\Cognitive Performance \Cognitive Deficits,92
+Cognitive Outcomes\Cognitive Performance \Cognitive Flexibility,59
+Cognitive Outcomes\Cognitive Performance \Cognitive Function,41
+Cognitive Outcomes\Cognitive Performance \Cognitive Inhibition,28
+Cognitive Outcomes\Cognitive Performance \Cognitive Speed,2
+Cognitive Outcomes\Cognitive Performance \General Cognition,57
+Cognitive Outcomes\Cognitive Performance \General Intelligence,7
+Cognitive Outcomes\Comprehension and Fluency\Category Fluency,40
+Cognitive Outcomes\Comprehension and Fluency\Comprehension,14
+Cognitive Outcomes\Comprehension and Fluency\Language Ability,109
+Cognitive Outcomes\Comprehension and Fluency\Letter Fluency,27
+Cognitive Outcomes\Comprehension and Fluency\Phonological Fluency,7
+Cognitive Outcomes\Comprehension and Fluency\Semantic Fluency,36
+Cognitive Outcomes\Comprehension and Fluency\Verbal Fluency,252
+Cognitive Outcomes\Comprehension and Fluency\Word Fluency,3
+Cognitive Outcomes\Executive Function\Decision Making,12
+Cognitive Outcomes\Executive Function\Planning,17
+Cognitive Outcomes\Executive Function\Verbal Executive Function,5
+Cognitive Outcomes\IQ\Decline From Pre-Morbid to Current IQ,7
+Cognitive Outcomes\IQ\IQ (Current),155
+Cognitive Outcomes\IQ\IQ (Premorbid),169
+Cognitive Outcomes\IQ\Nonverbal IQ,8
+Cognitive Outcomes\IQ\Performance IQ,30
+Cognitive Outcomes\IQ\Practical IQ,2
+Cognitive Outcomes\IQ\Verbal IQ,50
+Cognitive Outcomes\Learning\Verbal Learning,353
+Cognitive Outcomes\Learning\Visual Learning,189
+Cognitive Outcomes\Learning\Visuospatial Learning,15
+Cognitive Outcomes\Memory\Auditory Memory,16
+Cognitive Outcomes\Memory\Episodic Memory,42
+Cognitive Outcomes\Memory\Prospective Memory,16
+Cognitive Outcomes\Memory\Verbal Memory,431
+Cognitive Outcomes\Memory\Visual Memory,196
+Cognitive Outcomes\Memory\Working Memory,702
+Cognitive Outcomes\Memory\Autobiographical Memory,2
+Cognitive Outcomes\Memory\Delayed Recall,123
+Cognitive Outcomes\Memory\Explicit Recall,5
+Cognitive Outcomes\Memory\Face Memory,12
+Cognitive Outcomes\Memory\Immediate Recall,115
+Cognitive Outcomes\Memory\Implicit Recall,3
+Cognitive Outcomes\Memory\Logical Memory,39
+Cognitive Outcomes\Memory\Long-Term Recall,20
+Cognitive Outcomes\Memory\Non-Verbal Memory,15
+Cognitive Outcomes\Memory\Pattern Recognition Memory,8
+Cognitive Outcomes\Memory\Recognition Memory,9
+Cognitive Outcomes\Memory\Retrospective Memory,5
+Cognitive Outcomes\Memory\Semantic Memory,9
+Cognitive Outcomes\Memory\Short-Term Memory,27
+Cognitive Outcomes\Memory\Spatial Recognition Memory,9
+Cognitive Outcomes\Memory\Spatial Working Memory,60
+Cognitive Outcomes\Memory\Task Recall Accuracy,1
+Cognitive Outcomes\Motor Outcomes\Sensorimotor Function,16
+Cognitive Outcomes\Motor Outcomes\Motor Coordination,17
+Cognitive Outcomes\Motor Outcomes\Motor Dexterity,11
+Cognitive Outcomes\Motor Outcomes\Motor Function,25
+Cognitive Outcomes\Motor Outcomes\Motor Planning Ability,1
+Cognitive Outcomes\Motor Outcomes\Motor Speed,135
+Cognitive Outcomes\Perception\Perception and Visuospatial Abilities,27
+Cognitive Outcomes\Perception\Perceptual Organisation,12
+Cognitive Outcomes\Processing\Auditory Sensory Processing,1
+Cognitive Outcomes\Processing\Processing Speed,576
+Cognitive Outcomes\Reasoning/Problem Solving\Interpersonal Problem Solving,1
+Cognitive Outcomes\Reasoning/Problem Solving\Matrix Reasoning,6
+Cognitive Outcomes\Reasoning/Problem Solving\Perceptual Reasoning,7
+Cognitive Outcomes\Reasoning/Problem Solving\Visual-Spatial Reasoning,21
+Cognitive Outcomes\Social Cognition\Emotional,102
+Cognitive Outcomes\Social Cognition\Metacognition,16
+Cognitive Outcomes\Social Cognition\Theory of Mind,78
+Cognitive Outcomes\Social Cognition\Face Perception,4
+Cognitive Outcomes\Social Cognition\Facial Affect Recognition,35
+Cognitive Outcomes\Social Cognition\Mentalisation,8
+Cognitive Outcomes\Social Cognition\Social Cognitive Bias,5
+Cognitive Outcomes\Social Cognition\Social Inference,5
+Cognitive Outcomes\Social Cognition\Social Knowledge,1
+Cognitive Outcomes\Social Cognition\Social Metacognition,1
+Cognitive Outcomes\Spatial Outcomes\Spatial Ability,12
+Cognitive Outcomes\Spatial Outcomes\Spatial Planning,4
+Cognitive Outcomes\Spatial Outcomes\Spatial Span,2
+Cognitive Outcomes\Spatial Outcomes\Visuospatial Abilities,100
+Cognitive Outcomes\Verbal Outcomes\Verbal Ability,13
+Cognitive Outcomes\Verbal Outcomes\Verbal Abstraction,3
+Cognitive Outcomes\Verbal Outcomes\Verbal Comprehension,27
+Cognitive Outcomes\Verbal Outcomes\Verbal Knowledge,4
+Cognitive Outcomes\Verbal Outcomes\Verbal Reasoning,4
+Cognitive Outcomes\Verbal Outcomes\Verbal Recognition,1
+Cognitive Outcomes\Verbal Outcomes\Verbal Skills,2
+Cognitive Outcomes\Visual Outcomes\Visual Processing,21
+Cognitive Outcomes\Visual Outcomes\Visual Reproduction,10
+Cognitive Outcomes\Visual Outcomes\Visuoconstruction Ability,55
+Cognitive Outcomes\Visual Outcomes\Visuomotor Processing,5
+Cognitive Outcomes\Visual Outcomes\Visuomotor Speed,5
+Study and Sample\Condition \Schizoaffective\Bipolar Type,10
+Study and Sample\Condition \Schizoaffective\Depressive Type,13
+Study and Sample\Control Group\Other Clinical Controls\Neurological,10
+Study and Sample\Control Group\Other Clinical Controls\Physical,6
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric,131
+Study and Sample\Control Group\Other Clinical Controls\Risk Sample,101
+Study and Sample\Sample Size\n of Participants (Psychosis)\1-50,461
+Study and Sample\Sample Size\n of Participants (Psychosis)\51-100,383
+Study and Sample\Sample Size\n of Participants (Psychosis)\101-150,211
+Study and Sample\Sample Size\n of Participants (Psychosis)\151-200,92
+Study and Sample\Sample Size\n of Participants (Psychosis)\201-250,62
+Study and Sample\Sample Size\n of Participants (Psychosis)\251-300,44
+Study and Sample\Sample Size\n of Participants (Psychosis)\301-350,31
+Study and Sample\Sample Size\n of Participants (Psychosis)\351-400,18
+Study and Sample\Sample Size\n of Participants (Psychosis)\401-500,29
+Study and Sample\Sample Size\n of Participants (Psychosis)\501-600,21
+Study and Sample\Sample Size\n of Participants (Psychosis)\601-750,28
+Study and Sample\Sample Size\n of Participants (Psychosis)\751-1000,26
+Study and Sample\Sample Size\n of Participants (Psychosis)\1001-1250,36
+Study and Sample\Sample Size\n of Participants (Psychosis)\1251-1500,9
+Study and Sample\Sample Size\n of Participants (Psychosis)\1501-2000,4
+Study and Sample\Sample Size\n of Participants (Psychosis)\2001-3000,3
+Study and Sample\Sample Size\n of Participants (Psychosis)\3001-4000,2
+Study and Sample\Sample Size\n of Participants (Psychosis)\4001-36000,1
+Study and Sample\Sample Size\n of Participants (Psychosis)\36001-37000,1
+Study and Sample\Sample Size\n of Participants (Psychosis)\82001-83000,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid)\Acanthicifoline,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid)\Acetylene Dicarboxylate,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid)\Athamantin,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid)\Citric Acid,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid)\DDQ,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid)\Deoxymiroestrol,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid)\Guvacoline,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid)\Lasiocarpine,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid)\Phenolphthalein,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid)\Pyriculol,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid)\RRG,1
+Factors\Other Biomarkers\Metabolites (Cerebrospinal Fluid)\TAC,1
+Factors\Other Biomarkers\Microbiome\Gut Microbiome-Derived Metabolites,3
+Factors\Other Biomarkers\Microbiome\Intestinal Flora,1
+Factors\Other Biomarkers\Microbiome\Oropharyngeal Microbiome,1
+Factors\Other Biomarkers\Microbiome\Short-Chain Fatty Acid (SCFA),1
+Factors\Other Biomarkers\Microbiome\Tyrosine Biosynthesis,2
+Factors\Other Biomarkers\Neurodegeneration/Exosomes\ADE-Aβ40,1
+Factors\Other Biomarkers\Neurodegeneration/Exosomes\ADE-Aβ42,1
+Factors\Other Biomarkers\Neurodegeneration/Exosomes\Astrocyte-Derived Exosomes,2
+Factors\Other Biomarkers\Neurodegeneration/Exosomes\Neuron-Derived Exosomes,1
+Factors\Other Biomarkers\Neurodegeneration/Exosomes\Olfactory Neuroepithelium Cells Proliferation,1
+Factors\Other Biomarkers\Neurodegeneration/Exosomes\Phosphorylated Tau (p-tau181),1
+Factors\Other Biomarkers\Neurodegeneration/Exosomes\S100 Calcium-Binding Protein B (S100B),3
+Factors\Other Biomarkers\Oxidation\SOD Activity,7
+"Factors\Other Biomarkers\Oxidation\Antioxidant Enzyme (SOD, Mn-SOD and CuZn-SOD)",4
+Factors\Other Biomarkers\Oxidation\Glutathione (GSH),5
+Factors\Other Biomarkers\Oxidation\Glutathione Peroxidase 4,1
+Factors\Other Biomarkers\Oxidation\Malondialdehyde (MDA),5
+Factors\Other Biomarkers\Oxidation\Manganese Superoxide Dismutase (MnSOD),2
+Factors\Other Biomarkers\Oxidation\Oxidative Stress (Composite/Index),12
+Factors\Other Biomarkers\Oxidation\Paraoxonase 1,1
+Factors\Other Biomarkers\Oxidation\Plasma Malondialdehyde,1
+Factors\Other Biomarkers\Oxidation\Plasma Silent Information Regulator 1 (SIRT1),2
+Factors\Other Biomarkers\Oxidation\Protein Carbonyl Content (PCC),1
+Factors\Other Biomarkers\Oxidation\Sirtuin3 (Sirt3),1
+Factors\Other Biomarkers\Oxidation\Thiobarbituric Acid Reactive Substances (TBARS),2
+Factors\Other Biomarkers\Oxidation\TRPV1,1
+Factors\Other Biomarkers\Intestinal Mycobiota\Aspergillus,1
+Factors\Other Biomarkers\Intestinal Mycobiota\Purpureocillium,1
+Factors\Blood Markers\Metabolites (Serum)\Lactic Acid,3
+Factors\Blood Markers\Metabolites (Serum)\1-Methylhistidine,1
+Factors\Blood Markers\Metabolites (Serum)\2-Oxoarginine,1
+Factors\Blood Markers\Metabolites (Serum)\2-Thiopheneacrylic acid,1
+Factors\Blood Markers\Metabolites (Serum)\(3Z)-Phytochromobilin,1
+Factors\Blood Markers\Metabolites (Serum)\5-Methylthioadenosine,1
+Factors\Blood Markers\Metabolites (Serum)\13-eicosenoic acid,1
+"Factors\Blood Markers\Metabolites (Serum)\17-Methyl-18-norandrosta-4,13(17)-dien-3-one (MNDO)",1
+Factors\Blood Markers\Metabolites (Serum)\Arg Gln Ile,1
+Factors\Blood Markers\Metabolites (Serum)\Asp Lys Lys,1
+Factors\Blood Markers\Metabolites (Serum)\Aspartate,1
+Factors\Blood Markers\Metabolites (Serum)\β2-microglobulin,1
+Factors\Blood Markers\Metabolites (Serum)\Blood Urea Nitrogen,1
+Factors\Blood Markers\Metabolites (Serum)\Cadiamine,1
+Factors\Blood Markers\Metabolites (Serum)\Creatine,2
+Factors\Blood Markers\Metabolites (Serum)\Cystatin,1
+Factors\Blood Markers\Metabolites (Serum)\Ergothioneine,1
+Factors\Blood Markers\Metabolites (Serum)\Galalpha1-4Galbeta-Cer(d18:1/16:0) (GGC),1
+Factors\Blood Markers\Metabolites (Serum)\Glycerophosphocholine,2
+Factors\Blood Markers\Metabolites (Serum)\Glycerophosphoethanolamine,1
+Factors\Blood Markers\Metabolites (Serum)\HDD,1
+Factors\Blood Markers\Metabolites (Serum)\Hexazinone,1
+Factors\Blood Markers\Metabolites (Serum)\Iodoform,1
+Factors\Blood Markers\Metabolites (Serum)\Lysyl-Tyrosyl-Lysine,1
+Factors\Blood Markers\Metabolites (Serum)\MG(0:0/18:0/0:0),1
+Factors\Blood Markers\Metabolites (Serum)\MND,1
+Factors\Blood Markers\Metabolites (Serum)\MPIE,1
+Factors\Blood Markers\Metabolites (Serum)\Myo-inositol,1
+Factors\Blood Markers\Metabolites (Serum)\Myxalamid A,1
+Factors\Blood Markers\Metabolites (Serum)\N-acetylaspartate,1
+Factors\Blood Markers\Metabolites (Serum)\N-acetylaspartylglutamate,1
+Factors\Blood Markers\Metabolites (Serum)\N-Acetylserotonin,1
+Factors\Blood Markers\Metabolites (Serum)\N-acetyl-S-farnesyl-L-Cysteine,1
+Factors\Blood Markers\Metabolites (Serum)\N-docosahexaenoyl GABA,1
+Factors\Blood Markers\Metabolites (Serum)\N-methylundec-10- enamide (ME),1
+Factors\Blood Markers\Metabolites (Serum)\N-oleoyl methionine,1
+Factors\Blood Markers\Metabolites (Serum)\NDI,1
+Factors\Blood Markers\Metabolites (Serum)\Norathyriol,1
+"Factors\Blood Markers\Metabolites (Serum)\PE(20:5(5Z,8Z,11Z,14Z,17Z)/0:0) ",1
+Factors\Blood Markers\Metabolites (Serum)\Phosphocholine,2
+Factors\Blood Markers\Metabolites (Serum)\Phosphocreatine,1
+Factors\Blood Markers\Metabolites (Serum)\Phosphoethanolamine,1
+Factors\Blood Markers\Metabolites (Serum)\Phospholipid metabolism,1
+Factors\Blood Markers\Metabolites (Serum)\PS (13:0/12:0),1
+Factors\Blood Markers\Metabolites (Serum)\Pseudoargiopinin III,1
+Factors\Blood Markers\Metabolites (Serum)\Pseudopelletierine,1
+Factors\Blood Markers\Metabolites (Serum)\S-Farnesyl Thioacetic Acid,1
+Factors\Blood Markers\Metabolites (Serum)\S-Lactoylglutathione,1
+Factors\Blood Markers\Metabolites (Serum)\Serine,1
+Factors\Blood Markers\Metabolites (Serum)\Serratanidine,1
+Factors\Blood Markers\Metabolites (Serum)\Taurine,1
+Factors\Blood Markers\Metabolites (Serum)\TCA,1
+Factors\Blood Markers\Metabolites (Serum)\Theobromine,1
+Factors\Blood Markers\Metabolites (Serum)\Thr Lys Lys,1
+"Factors\Blood Markers\Metabolites (Serum)\Trans-2,3,4-Trimethoxycinnamate",1
+Factors\Blood Markers\Metabolites (Serum)\Uric Acid,2
+Factors\Blood Markers\Metabolites (Serum)\Val Val,1
+Factors\Blood Markers\Vitamin Levels\Ferritin,1
+Factors\Blood Markers\Vitamin Levels\Iron,1
+Factors\Blood Markers\Vitamin Levels\Serum Folate,1
+Factors\Blood Markers\Vitamin Levels\Transferrin,1
+Factors\Blood Markers\Vitamin Levels\Vitamin B7,1
+Factors\Blood Markers\Vitamin Levels\Vitamin B12,1
+Factors\Blood Markers\Vitamin Levels\Vitamin D,7
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function,28
+Factors\Brain Characteristics\Brain Function\Connectivity and Functional Networks,30
+Factors\Brain Characteristics\Brain Function\Cortical Activation,8
+Factors\Brain Characteristics\Brain Function\Electrophysiology and ERP,30
+Factors\Brain Characteristics\Brain Function\Task and Region-Specific Activation,54
+Factors\Brain Characteristics\Brain Structure\Change and Abnormalities,42
+Factors\Brain Characteristics\Brain Structure\Cortical Surface Features,23
+Factors\Brain Characteristics\Brain Structure\Density and Thickness,17
+Factors\Brain Characteristics\Brain Structure\Volume,83
+Factors\Brain Characteristics\Brain Structure\Cerebral Cortical Structures,5
+Factors\Brain Characteristics\Brain Structure\Cerebrospinal Fluid,2
+Factors\Brain Characteristics\Brain Structure\Corona Radiata,1
+Factors\Brain Characteristics\Brain Structure\Fractional Anisotropy (FA),20
+Factors\Brain Characteristics\Brain Structure\Length of Lateral Sulcus,1
+Factors\Brain Characteristics\Brain Structure\Mean Diffusivity,2
+Factors\Brain Characteristics\Brain Structure\Orbitofrontal Surface Morphology,1
+Factors\Brain Characteristics\Brain Structure\Prefrontal Cortex,3
+Factors\Brain Characteristics\Brain Structure\Structural Connectivity,2
+Factors\Brain Characteristics\Brain Structure\Ventricle-Brain Ratio (VBR),1
+Factors\Brain Characteristics\Brain Structure\White Matter Structure,25
+Factors\Brain Characteristics\Brain Structure\White Matter Tracts,7
+Factors\Communication\Communication Skills\Context Communication,1
+Factors\Communication\Communication Skills\Conversational Communication,1
+Factors\Communication\Communication Skills\Linguistic,1
+Factors\Communication\Communication Skills\Paralinguistic,1
+Factors\Demographics\Education\Achievement Test Scores (Grades 1-12),2
+Factors\Demographics\Education\Highest Level of Education,17
+Factors\Demographics\Education\Premorbid School Performance,4
+Factors\Demographics\Education\SAT/PSAT Scores,1
+Factors\Demographics\Education\Years of Education,89
+Factors\Demographics\Family History\Family History of Major Psychiatric Disorders,11
+Factors\Demographics\Family History\Family History of Psychosis,26
+Factors\Demographics\Family History\Family History of Sociopathy,1
+Factors\Demographics\Parental Factors\Maternal Age,1
+Factors\Demographics\Parental Factors\Maternal Education,20
+Factors\Demographics\Parental Factors\Parental Education,19
+Factors\Demographics\Parental Factors\Parental Socioeconomic Status,24
+Factors\Demographics\Parental Factors\Paternal Age,1
+Factors\Demographics\Parental Factors\Paternal Education,14
+Factors\Demographics\Socioeconomic Status\Housing and Living Situation,23
+Factors\Demographics\Socioeconomic Status\Living in Certain Areas,4
+Factors\Demographics\Socioeconomic Status\Social Class,4
+Factors\Demographics\Socioeconomic Status\Work Income ,4
+Factors\Functioning and Quality of Life\Daily Activity\Activities of Community Living,1
+Factors\Functioning and Quality of Life\Daily Activity\Activities of Daily Living,8
+Factors\Functioning and Quality of Life\Daily Activity\Engagement in Activities,1
+Factors\Functioning and Quality of Life\Daily Activity\Recreational Engagement,1
+Factors\Functioning and Quality of Life\Disability\Mobility,4
+Factors\Functioning and Quality of Life\Disability\Needs for Care,2
+Factors\Functioning and Quality of Life\Disability\Personal Care Disability,5
+Factors\Functioning and Quality of Life\Disability\Physical Functioning,13
+Factors\Functioning and Quality of Life\Disability\Psychiatric Disability,1
+Factors\Functioning and Quality of Life\Disability\Self-Care,15
+Factors\Functioning and Quality of Life\Disability\Self-Reported Disability,2
+Factors\Functioning and Quality of Life\Occupational Functioning\Working Status,3
+Factors\Functioning and Quality of Life\Occupational Functioning\Employment Status,60
+Factors\Functioning and Quality of Life\Occupational Functioning\Getting Preferred Job,1
+Factors\Functioning and Quality of Life\Occupational Functioning\Number of Days Worked in the Past 30 Days,1
+Factors\Functioning and Quality of Life\Occupational Functioning\Occupation,8
+Factors\Functioning and Quality of Life\Occupational Functioning\Unemployment,3
+Factors\Functioning and Quality of Life\Occupational Functioning\Work Adjustment,3
+Factors\Functioning and Quality of Life\Occupational Functioning\Work Skills,3
+Factors\Functioning and Quality of Life\Occupational Functioning\Working Time,4
+Factors\Functioning and Quality of Life\Premorbid Adjustment\Premorbid Adjustment in Childhood,2
+Factors\Functioning and Quality of Life\Premorbid Adjustment\Premorbid Adjustment in Early Adolescence,1
+Factors\Functioning and Quality of Life\Premorbid Adjustment\Premorbid Adjustment in Late Adolescence,1
+Factors\Functioning and Quality of Life\Premorbid Adjustment\Premorbid Adjustment in Adulthood,1
+Factors\Functioning and Quality of Life\Social Functioning\Communication Functioning,7
+Factors\Functioning and Quality of Life\Social Functioning\Community Functioning,19
+Factors\Functioning and Quality of Life\Social Functioning\Family Functioning,4
+Factors\Genetic\Gene Regulation\DNA Methylation Levels,2
+Factors\Genetic\Gene Regulation\miRNA,2
+Factors\Genetic\Gene Regulation\miR-195,1
+Factors\Genetic\Gene Regulation\MRNA,1
+Factors\Genetic\Genes\5-HTR2A,1
+Factors\Genetic\Genes\AJUBA,1
+Factors\Genetic\Genes\ANK3,1
+Factors\Genetic\Genes\BASP1,1
+Factors\Genetic\Genes\C4A,1
+Factors\Genetic\Genes\C9orf135,1
+Factors\Genetic\Genes\CCNE1,1
+Factors\Genetic\Genes\CHRNA4,1
+Factors\Genetic\Genes\CHRNA7,1
+Factors\Genetic\Genes\CHRNB2,1
+Factors\Genetic\Genes\CNNM2,1
+Factors\Genetic\Genes\CNR1,1
+Factors\Genetic\Genes\COMT,12
+Factors\Genetic\Genes\CSMD1,2
+Factors\Genetic\Genes\DAOA,1
+Factors\Genetic\Genes\DBH,1
+Factors\Genetic\Genes\DISC1,2
+Factors\Genetic\Genes\DNA Repair,1
+Factors\Genetic\Genes\DOCK4,1
+Factors\Genetic\Genes\DTNBP1,2
+Factors\Genetic\Genes\GRASP,1
+Factors\Genetic\Genes\GRM5,1
+Factors\Genetic\Genes\HCN1,1
+Factors\Genetic\Genes\HTF9C,1
+Factors\Genetic\Genes\KCNQ1,1
+Factors\Genetic\Genes\KIF15,1
+Factors\Genetic\Genes\LIF,1
+Factors\Genetic\Genes\Lissencephaly-Related Genes,1
+Factors\Genetic\Genes\MIR137,1
+Factors\Genetic\Genes\NEDD4,1
+Factors\Genetic\Genes\Neuritin 1,1
+Factors\Genetic\Genes\NOS1,1
+Factors\Genetic\Genes\NR4A2,1
+Factors\Genetic\Genes\NRG1,3
+Factors\Genetic\Genes\NRG3,2
+Factors\Genetic\Genes\NRGN,1
+Factors\Genetic\Genes\NRN1,1
+Factors\Genetic\Genes\OR13C9,1
+Factors\Genetic\Genes\PHC1,1
+Factors\Genetic\Genes\PPP3CC,1
+Factors\Genetic\Genes\PTPN5,1
+Factors\Genetic\Genes\RELNSAT6,1
+Factors\Genetic\Genes\RGS4,1
+Factors\Genetic\Genes\SCN2A,1
+Factors\Genetic\Genes\SLC6A3,1
+Factors\Genetic\Genes\SNAP-25,1
+Factors\Genetic\Genes\Sult4A1,1
+Factors\Genetic\Genes\TNF-α,2
+Factors\Genetic\Genes\VLDLR,1
+Factors\Genetic\Genes\ZDHHC8,1
+Factors\Genetic\SNPs\General SNP Mentions,4
+Factors\Genetic\SNPs\Gene-Linked SNPs,58
+Factors\Genetic\SNPs\Specialised SNPs,6
+Factors\Genetic\SNPs\Specific SNPs (rs IDs),20
+Factors\Inflammation and Immune System\Immune Response and Antibodies\Candida Albicans (IgG Antibodies),1
+Factors\Inflammation and Immune System\Immune Response and Antibodies\IgA Responses to Noxious/Protective TRYCATs (IgA NOX_PRO),2
+Factors\Inflammation and Immune System\Immune Response and Antibodies\IgA to Gram-Negative Bacteria,2
+Factors\Inflammation and Immune System\Immune Response and Antibodies\IgM Antibody,3
+Factors\Inflammation and Immune System\Immune System\Immune Activation Index,1
+Factors\Inflammation and Immune System\Immune System\Immune Dysfunction,3
+Factors\Inflammation and Immune System\Immune System\Interferon,2
+Factors\Inflammation and Immune System\Immune System\White Blood Cells,2
+Factors\Inflammation and Immune System\Inflammation\Adhesion Molecules,6
+Factors\Inflammation and Immune System\Inflammation\Cell Types and Counts,11
+Factors\Inflammation and Immune System\Inflammation\Chemokines,11
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors,60
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers,26
+Factors\Inflammation and Immune System\Inflammation\Senescence-Associated Secretory Phenotype (SASP) Components,1
+Factors\Inflammation and Immune System\Inflammation\Matrix Metalloproteinase 9 (MMP-9),2
+Factors\Inflammation and Immune System\Inflammation\Systemic Immune-Inﬂammation Index,2
+Factors\Inflammation and Immune System\Infection\Covid-19 Infection,4
+Factors\Inflammation and Immune System\Infection\Cytomegalovirus (CMV),4
+Factors\Inflammation and Immune System\Infection\Herpes Simplex Virus Type 1 (HSV-1),10
+Factors\Inflammation and Immune System\Infection\Herpes Simplex Virus Type 2 (HSV-2),1
+Factors\Inflammation and Immune System\Infection\HIV Status,1
+Factors\Inflammation and Immune System\Infection\In Utero Influenza and Toxoplasmosis,1
+Factors\Inflammation and Immune System\Infection\Maternal Reproductive Infection,2
+Factors\Inflammation and Immune System\Infection\Pneumonia,1
+Factors\Inflammation and Immune System\Infection\Toxoplasma Gondii Antibodies ,4
+Factors\Internal and Subjective Processes\Coping Strategies\Adaptive Coping,2
+Factors\Internal and Subjective Processes\Coping Strategies\Approach Coping,1
+Factors\Internal and Subjective Processes\Coping Strategies\Avoidance Coping,1
+Factors\Internal and Subjective Processes\Coping Strategies\Maladaptive Coping,2
+Factors\Internal and Subjective Processes\Inhibitory Control\Inhibited Temperament,1
+Factors\Internal and Subjective Processes\Inhibitory Control\Proactive Inhibition,1
+Factors\Internal and Subjective Processes\Inhibitory Control\Reactive Inhibition,1
+Factors\Internal and Subjective Processes\Motivation\Achievement Motivation,1
+Factors\Internal and Subjective Processes\Motivation\Autonomous Motivation,2
+Factors\Internal and Subjective Processes\Motivation\Extrinsic Motivation,1
+Factors\Internal and Subjective Processes\Motivation\Incentive Motivation,2
+Factors\Internal and Subjective Processes\Motivation\Intrinsic Motivation,2
+Factors\Metabolic\Blood Pressure\Diastolic Pressure,7
+Factors\Metabolic\Blood Pressure\Hypertension,7
+Factors\Metabolic\Blood Pressure\Systolic Pressure,8
+Factors\Metabolic\Body Composition\Abdominal obesity,5
+Factors\Metabolic\Body Composition\BMI,110
+Factors\Metabolic\Body Composition\Height,4
+Factors\Metabolic\Body Composition\Muscle Mass,1
+Factors\Metabolic\Body Composition\Obesity,6
+Factors\Metabolic\Body Composition\Waist Circumference,19
+Factors\Metabolic\Body Composition\Weight,15
+Factors\Metabolic\Diet\Adherence to Mediterranean Diet (aMED),2
+Factors\Metabolic\Diet\Nutrition Status,1
+Factors\Metabolic\Exercise\Aerobic Fitness,3
+Factors\Metabolic\Exercise\Number of Daily Steps Taken,3
+Factors\Metabolic\Exercise\Physical Activity,6
+Factors\Metabolic\Exercise\Sedentary Behaviour,4
+Factors\Metabolic\Glucose-Insulin Homeostasis\Diabetes,12
+Factors\Metabolic\Glucose-Insulin Homeostasis\Fasting Blood Glucose,15
+Factors\Metabolic\Glucose-Insulin Homeostasis\Glucose Levels,2
+Factors\Metabolic\Glucose-Insulin Homeostasis\Glucose Tolerance (Impaired),2
+Factors\Metabolic\Glucose-Insulin Homeostasis\Glycosylated Hemoglobin (HbA1c) Levels,5
+Factors\Metabolic\Glucose-Insulin Homeostasis\Hyperglycaemia,2
+Factors\Metabolic\Glucose-Insulin Homeostasis\Insulin Levels,3
+Factors\Metabolic\Glucose-Insulin Homeostasis\Insulin Resistance,1
+Factors\Metabolic\Lipid\Apolipoprotein A1 (ApoA1),3
+Factors\Metabolic\Lipid\Apolipoprotein B (ApoB),3
+Factors\Metabolic\Lipid\Cholesterol (CHO),15
+Factors\Metabolic\Lipid\Cholesterol (HDL-C),26
+Factors\Metabolic\Lipid\Cholesterol (LDL-C),16
+Factors\Metabolic\Lipid\Hypolipidemia,1
+Factors\Metabolic\Lipid\Lipid Metabolism,1
+Factors\Metabolic\Lipid\Non-High-Density Lipoprotein Cholesterol,1
+Factors\Metabolic\Lipid\Triglycerides,23
+Factors\Metabolic\Metabolic Syndrome\Metabolic Disorder,1
+Factors\Metabolic\Metabolic Syndrome\Metabolic Disturbance,2
+Factors\Metabolic\Metabolic Syndrome\Metabolic Risk Factors,3
+Factors\Physical Health\Obstetric Complications\Birth Weight,1
+Factors\Physical Health\Obstetric Complications\Complications During Pregnancy,2
+Factors\Physical Health\Olfactory\Odor Identification,4
+Factors\Physical Health\Olfactory\Odor Naming and Interpretation,3
+Factors\Physical Health\Olfactory\Olfactory Deﬁcits,3
+Factors\Physical Health\Physical Comorbidity\Movement Disorder,21
+Factors\Physical Health\Physical Comorbidity\Asthma Severity,1
+Factors\Physical Health\Physical Comorbidity\Carotid Intima-Media Thickness,1
+Factors\Physical Health\Physical Comorbidity\Frailty/History of Falls,4
+Factors\Physical Health\Physical Comorbidity\Hearing Problems,1
+Factors\Physical Health\Physical Comorbidity\Heart Disease,2
+Factors\Physical Health\Physical Comorbidity\Mitochondrial Dysfunction,1
+Factors\Physical Health\Physical Comorbidity\Retinal Vascular Caliber,1
+Factors\Physical Health\Physical Comorbidity\Somatic Concern,1
+Factors\Physical Health\Physical Comorbidity\Vision Problems,1
+Factors\Physical Health\Sleep\Circadian Rhythm ,1
+Factors\Physical Health\Sleep\Insomnia Severity,3
+Factors\Physical Health\Sleep\Sleep Duration,5
+Factors\Physical Health\Sleep\Sleep Efficiency,4
+Factors\Physical Health\Sleep\Sleep Latency,3
+Factors\Physical Health\Sleep\Sleep Spindle Density,2
+"Factors\Physical Health\Sleep\Sleep Stages (Stage 1, Stage 2, REM Duration)",3
+Factors\Physical Health\Sleep\Slow Wave Sleep (SWS),3
+Factors\Psychopathology\Emotions\Activation (Heightened Emotional State),5
+Factors\Psychopathology\Emotions\Emotion Inference Questionnaire,1
+Factors\Psychopathology\Emotions\Hopelessness,1
+Factors\Psychopathology\Emotions\Loneliness,2
+"Factors\Psychopathology\Emotions\Momentary Moods (Anxious, Happy, Relaxed, Sad)",3
+Factors\Psychopathology\Emotions\Sadness ,1
+Factors\Psychopathology\Emotions\Stress,3
+Factors\Psychopathology\Emotions\Happiness,1
+Factors\Psychopathology\Illness Characteristics\Clinical Stage,90
+Factors\Psychopathology\Illness Characteristics\Illness Duration,483
+Factors\Psychopathology\Illness Characteristics\Patient Status,4
+Factors\Psychopathology\Illness Characteristics\Specific Schizophrenia Diagnosis,24
+Factors\Psychopathology\Illness Characteristics\Disease Course,8
+Factors\Psychopathology\Illness Characteristics\Number of Psychotic Episodes,17
+Factors\Psychopathology\Illness Characteristics\Recovery Stage,7
+Factors\Psychopathology\Insight\Awareness of Mental Disorder,15
+Factors\Psychopathology\Insight\Awareness of the Consequences of Mental Disorder,5
+Factors\Psychopathology\Insight\Awareness of the Effects of Medication,5
+Factors\Psychopathology\Insight\Cognitive Insight,13
+Factors\Psychopathology\Insight\Insight into Illness,41
+Factors\Psychopathology\Insight\Subjective Cognitive Complaints,8
+Factors\Psychopathology\Mood and Anxiety\Affective Deficits,4
+Factors\Psychopathology\Mood and Anxiety\Affective Symptoms,14
+Factors\Psychopathology\Mood and Anxiety\Anxiety,30
+Factors\Psychopathology\Mood and Anxiety\Depressive Symptoms,157
+Factors\Psychopathology\Mood and Anxiety\Manic Symptoms,17
+Factors\Psychopathology\Psychiatric Comorbidity\Antisocial Personality Disorder,1
+Factors\Psychopathology\Psychiatric Comorbidity\Alzheimer’s or Dementia ,2
+Factors\Psychopathology\Psychiatric Comorbidity\Attention Deficit/Hyperactivity Disorder,1
+Factors\Psychopathology\Psychiatric Comorbidity\Autistic Features (PAUSS),2
+Factors\Psychopathology\Psychiatric Comorbidity\Obsessive Compulsive Disorder,5
+Factors\Psychopathology\Psychiatric Comorbidity\Obsessive Compulsive Symptoms,10
+Factors\Psychopathology\Psychiatric Comorbidity\Psychopathy,2
+Factors\Psychopathology\Psychiatric Comorbidity\PTSD,3
+Factors\Psychopathology\Psychiatric Comorbidity\Social Anxiety,1
+Factors\Psychopathology\Social and Communication Difficulties\Active Social Avoidance,3
+Factors\Psychopathology\Social and Communication Difficulties\Asocial Beliefs,3
+Factors\Psychopathology\Social and Communication Difficulties\Hostility ,3
+Factors\Psychopathology\Social and Communication Difficulties\Hostility-Suspicion,2
+Factors\Psychopathology\Social and Communication Difficulties\Interpersonal Relationship Disturbances,4
+Factors\Psychopathology\Social and Communication Difficulties\Lack of Spontaneity and Flow of Conversation,2
+Factors\Psychopathology\Social and Communication Difficulties\Poor Rapport,2
+Factors\Psychopathology\Social and Communication Difficulties\Social Exclusion,1
+Factors\Psychopathology\Social and Communication Difficulties\Social Isolation,4
+Factors\Psychopathology\Suicidality/Self-Harm\Current,5
+Factors\Psychopathology\Suicidality/Self-Harm\Lifetime,3
+Factors\Psychopathology\Suicidality/Self-Harm\Past Self-Harm,1
+Factors\Psychopathology\Suicidality/Self-Harm\Suicidal Ideation,15
+Factors\Psychopathology\Suicidality/Self-Harm\Suicide Attempts,17
+Factors\Psychopathology\Symptoms\Disorganised Symptoms,58
+Factors\Psychopathology\Symptoms\Negative Symptoms,589
+Factors\Psychopathology\Symptoms\Positive Symptoms,552
+Factors\Psychopathology\Symptoms\Anomalous Self-Experiences,1
+Factors\Psychopathology\Symptoms\Behavioural Deviance,2
+Factors\Psychopathology\Symptoms\Disinhibition,1
+Factors\Psychopathology\Symptoms\General Psychopathology (PANSS),218
+Factors\Psychopathology\Symptoms\Severity of Psychotic Symptoms,287
+Factors\Psychopathology\Violent Behaviours\Aggression,4
+Factors\Psychopathology\Violent Behaviours\Committed homicide,1
+Factors\Psychopathology\Violent Behaviours\History of violence,7
+Factors\Psychopathology\Violent Behaviours\Proneness to violence,3
+Factors\Psychopathology\Violent Behaviours\Violence,14
+Factors\Signalling Molecules\Endocannabinoid system\Cannabinoid 1 Receptor Availability,1
+Factors\Signalling Molecules\Endocannabinoid system\Diacylglycerol Lipase Expression,1
+Factors\Signalling Molecules\Endocannabinoid system\Fatty Acid Amide Hydrolase Expression,1
+Factors\Signalling Molecules\Endocannabinoid system\Monoacylglycerol Lipase Expression,1
+Factors\Signalling Molecules\Endocannabinoid system\Peripheral N-acyl Phosphatidylethanolamine Phospholipase Expression,1
+Factors\Signalling Molecules\Hormones\Cortisol,6
+Factors\Signalling Molecules\Hormones\Insulin-Like Growth Factor (IGF) System,2
+Factors\Signalling Molecules\Hormones\Neurotrophic Factors,26
+Factors\Signalling Molecules\Hormones\Sex Hormones,2
+Factors\Signalling Molecules\Hormones\Thyroid Hormones,6
+Factors\Signalling Molecules\Hormones\Arginine Vasopressin (AVP),1
+Factors\Signalling Molecules\Hormones\DHEA-S,1
+Factors\Signalling Molecules\Hormones\Erythropoietin (EPO),1
+Factors\Signalling Molecules\Hormones\Estrone 3-Sulfate,1
+Factors\Signalling Molecules\Hormones\HMW Adiponectin,1
+Factors\Signalling Molecules\Hormones\Leptin,1
+Factors\Signalling Molecules\Hormones\Plasma Oxytocin,4
+Factors\Signalling Molecules\Hormones\Prolactin Levels,5
+Factors\Signalling Molecules\Hormones\Plasma Vasopressin Level,1
+Factors\Signalling Molecules\Neurotransmitter\5-HT,1
+Factors\Signalling Molecules\Neurotransmitter\5-Hydroxyindoleacetic Acid (5-HIAA),1
+Factors\Signalling Molecules\Neurotransmitter\CB R-5-HT R-HET Expression ,1
+Factors\Signalling Molecules\Neurotransmitter\CHRM1 Sequence,1
+Factors\Signalling Molecules\Neurotransmitter\D2 and D3 Binding Potential,1
+Factors\Signalling Molecules\Neurotransmitter\Extrastriatal Dopamine Levels,2
+Factors\Signalling Molecules\Neurotransmitter\GABA Receptor Function,1
+Factors\Signalling Molecules\Neurotransmitter\GABA Concentration,5
+Factors\Signalling Molecules\Neurotransmitter\Glutamate and Glutamine Levels,7
+Factors\Signalling Molecules\Neurotransmitter\Glutamate Levels,6
+Factors\Signalling Molecules\Neurotransmitter\Homovanillic Acid Level,3
+Factors\Signalling Molecules\Neurotransmitter\Lipid Composition of RBC Membrane,1
+Factors\Signalling Molecules\Neurotransmitter\N-methyl-D-aspartate (NMDA) Receptor Dysfunction,2
+Factors\Signalling Molecules\Neurotransmitter\NMDAR Co-Agonists,1
+Factors\Signalling Molecules\Neurotransmitter\Orexin-A Levels,3
+Factors\Signalling Molecules\Neurotransmitter\Plasma 3-methoxy- 4-hydroxyphenylglycol (MHPG),1
+Factors\Signalling Molecules\Neurotransmitter\Plasma Neuronal Pentraxins (NPTXs) Levels,1
+Factors\Signalling Molecules\Neurotransmitter\Serotonin2A Binding,2
+Factors\Signalling Molecules\Neurotransmitter\Serotonin (5-HT) Levels (Cerebrospinal Fluid),1
+Factors\Signalling Molecules\Neurotransmitter\Serum Neuropeptides,1
+Factors\Signalling Molecules\Neurotransmitter\Short Interval Intracortical Inhibition (SICI) - GABAergic Inhibition,1
+Factors\Signalling Molecules\Neurotransmitter\Synaptosomal-Associated Protein (SNAP)-25 and Synaptotagmin (SYT)1,1
+Factors\Signalling Molecules\Neurotransmitter\Synaptic Density,1
+Factors\Signalling Molecules\Neurotransmitter\Synaptic Pruning,1
+Factors\Signalling Molecules\Tryptophan Catabolites\3-Hydroxy Kynurenine,2
+Factors\Signalling Molecules\Tryptophan Catabolites\Anthranilic Acid,1
+Factors\Signalling Molecules\Tryptophan Catabolites\Kynurenic Acid,3
+Factors\Signalling Molecules\Tryptophan Catabolites\Quinolinic Acid,2
+Factors\Signalling Molecules\Tryptophan Catabolites\Picolinic Acid,1
+Factors\Signalling Molecules\Tryptophan Catabolites\Tryptophan,2
+Factors\Signalling Molecules\Tryptophan Catabolites\Proline,1
+Factors\Social\Relationships\Marital Status,64
+Factors\Social\Relationships\Non-Familial Relationships,2
+Factors\Social\Relationships\Number of Friends and Family,3
+Factors\Social\Relationships\Partnership,2
+Factors\Social\Relationships\Relationship Status,4
+Factors\Social\Relationships\Relationship Perception,1
+Factors\Social\Relationships\Relationships with Families,1
+Factors\Social\Relationships\Romantic Relationships,1
+Factors\Stressful Life Events\ACEs\Childhood Adversity,6
+Factors\Stressful Life Events\ACEs\Childhood Trauma,24
+Factors\Stressful Life Events\ACEs\Early Trauma,7
+Factors\Stressful Life Events\ACEs\Emotional Abuse,1
+Factors\Stressful Life Events\ACEs\Emotional Neglect,4
+Factors\Stressful Life Events\ACEs\Grew Up with Both Parents,1
+Factors\Stressful Life Events\ACEs\Physical Abuse,1
+Factors\Stressful Life Events\ACEs\Physical Neglect,1
+Factors\Stressful Life Events\ACEs\Sexual Abuse,1
+Factors\Stressful Life Events\Childhood Issues\Delinquency,1
+Factors\Stressful Life Events\Childhood Issues\Social Problems,1
+Factors\Substance Use\Alcohol\Alcohol Abuse,4
+Factors\Substance Use\Alcohol\Alcohol Consumption (Current),17
+Factors\Substance Use\Alcohol\Alcohol Consumption (Historical),12
+Factors\Substance Use\Alcohol\Alcohol Dependence,7
+Factors\Substance Use\Alcohol\Alcohol Use Disorder,2
+Factors\Substance Use\Alcohol\Consumption Prior to Onset,1
+Factors\Substance Use\Alcohol\Consumption After Onset,1
+Factors\Substance Use\Cannabis\Cannabis Related Shape Differences in Brain,1
+Factors\Substance Use\Cannabis\Age of Cannabis Use,10
+Factors\Substance Use\Cannabis\Cannabis Use (Current),34
+Factors\Substance Use\Cannabis\Cannabis Use (Historical),22
+Factors\Substance Use\Cannabis\Cannabis Use Pattern,9
+Factors\Substance Use\Cannabis\Cannabis Use Previous 3 Months,2
+Factors\Substance Use\Cocaine\Cocaine Dependence,1
+Factors\Substance Use\Cocaine\Cocaine Use (Current),1
+Factors\Substance Use\Cocaine\Cocaine Use (Historical),2
+Factors\Substance Use\Tobacco\Smoking,122
+Factors\Substance Use\Tobacco\ Nicotine (Smoke/Snuff),4
+Factors\Substance Use\Tobacco\Nicotine Dependence,9
+Factors\Substance Use\Tobacco\Tobacco Use Disorder,5
+Factors\Substance Use\Substance Use\Substance Use (Current),4
+Factors\Substance Use\Substance Use\Substance Use (Historical),9
+Factors\Treatment Characteristics\Hospitalisation\Duration of Hospital Stay,37
+Factors\Treatment Characteristics\Hospitalisation\Hospitalised vs Outpatient,11
+Factors\Treatment Characteristics\Hospitalisation\Number of Admissions,48
+Factors\Treatment Characteristics\Hospitalisation\Rehospitalisation,2
+Factors\Treatment Characteristics\Hospitalisation\Voluntary or Involuntary Admission,3
+Factors\Treatment Characteristics\Medication\Anticholinergic Medication,33
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication,495
+Factors\Treatment Characteristics\Medication\Any Psychotropic Medication,57
+Factors\Treatment Characteristics\Medication\Antiparkinsonian Medication,7
+Factors\Treatment Characteristics\Medication\Nocodazole,1
+Factors\Treatment Characteristics\Medication\Polypharmacy,13
+Factors\Treatment Characteristics\Medication\Tetracaine,1
+Factors\Treatment Characteristics\Treatment Attitude\Compassionate and Empathic Care,1
+Factors\Treatment Characteristics\Treatment Attitude\Medication Attitudes,2
+Factors\Treatment Characteristics\Treatment Attitude\Service Engagement with MH Services,2
+Factors\Treatment Characteristics\Treatment Attitude\Treatment Adherence,17
+Factors\Treatment Characteristics\Treatment History\Antipsychotic Free,2
+Factors\Treatment Characteristics\Treatment History\Early Specialised Intervention Treatment,1
+Factors\Treatment Characteristics\Treatment History\History of ECT,5
+Factors\Treatment Characteristics\Treatment History\Lifetime Antipsychotic Exposure,5
+Factors\Treatment Characteristics\Treatment History\Long-Term Care Utilisation,2
+Factors\Treatment Characteristics\Treatment History\Psychotherapy Past,1
+Factors\Treatment Characteristics\Treatment History\Utilisation of Healthcare,1
+Cognitive Outcomes\Attention and Vigilance\Attention\Attention and Concentration,11
+Cognitive Outcomes\Attention and Vigilance\Attention\Attention Control,3
+Cognitive Outcomes\Attention and Vigilance\Attention\Attention Deficits (Executive),2
+Cognitive Outcomes\Attention and Vigilance\Attention\Attention Deficits (Orienting),2
+Cognitive Outcomes\Attention and Vigilance\Attention\Auditory Attention,1
+Cognitive Outcomes\Attention and Vigilance\Attention\Digit Span,20
+Cognitive Outcomes\Attention and Vigilance\Attention\Divided Attention,4
+Cognitive Outcomes\Attention and Vigilance\Attention\Selective Attention,9
+Cognitive Outcomes\Attention and Vigilance\Attention\Sustained Attention,37
+Cognitive Outcomes\Attention and Vigilance\Attention\Visual Attention,15
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\5-Cog Battery,1
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\BACS,69
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\MATRICS Consensus Cognitive Battery (MCCB),98
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\RBANS Total Score,60
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\Addenbrooke’s Cognitive Examination,5
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\Aged Schizophrenia Assessment Schedule-Cognitive Battery,1
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\Brief Cognitive Assessment Tool for Schizophrenia (B-CATS),1
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\Bonn Scale for the Assessment of Basic Symptoms (BSABS),1
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\CANTAB,10
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\COGLAB (Cognitive Laboratory),2
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\Neurocognitive Function (HDS-R),1
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\Neuropsychological Assessment Battery (NAB),1
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\PennCNB,12
+Cognitive Outcomes\Cognitive Performance \Cognitive Impairment Batteries\Cognitive Impairment (MoCA),23
+Cognitive Outcomes\Cognitive Performance \Cognitive Impairment Batteries\Cognitive Dysfunction (PGIBBD),1
+Cognitive Outcomes\Cognitive Performance \Cognitive Impairment Batteries\Cognitive Impairment (BCRS),1
+Cognitive Outcomes\Cognitive Performance \Cognitive Impairment Batteries\Cognitive Impairment (BNA),2
+Cognitive Outcomes\Cognitive Performance \Cognitive Impairment Batteries\Cognitive Impairment (MMSE),55
+Cognitive Outcomes\Cognitive Performance \Cognitive Impairment Batteries\Cognitive Impairment (SCIP),6
+Cognitive Outcomes\Cognitive Performance \Cognitive Impairment Batteries\Cognitive Impairment (TICS),2
+Cognitive Outcomes\Cognitive Performance \Cognitive Impairment Batteries\Chinese Brief Neurocognitive Suite of Tests (C-BCT),2
+Cognitive Outcomes\Cognitive Performance \Cognitive Impairment Batteries\Global Deficit Score (GDS),1
+Cognitive Outcomes\Executive Function\Decision Making\Impulsive and Risky Decision Making,7
+Cognitive Outcomes\Memory\Auditory Memory\Auditory Working Memory,12
+Cognitive Outcomes\Memory\Episodic Memory\Episodic/Semantic Memory Impairments,2
+Cognitive Outcomes\Memory\Episodic Memory\Episodic verbal memory ,5
+Cognitive Outcomes\Memory\Prospective Memory\Time-Based PM,3
+Cognitive Outcomes\Memory\Prospective Memory\Event-Based PM,3
+Cognitive Outcomes\Memory\Verbal Memory\Verbal Episodic Memory,1
+Cognitive Outcomes\Memory\Verbal Memory\Verbal Working Memory,29
+Cognitive Outcomes\Memory\Visual Memory\Visual Working Memory,19
+Cognitive Outcomes\Memory\Visual Memory\Visuospatial Memory,30
+Cognitive Outcomes\Memory\Working Memory\Arithmetic,3
+Cognitive Outcomes\Motor Outcomes\Sensorimotor Function\Sensory,2
+Cognitive Outcomes\Motor Outcomes\Sensorimotor Function\Sensory Gating Deficit,1
+Cognitive Outcomes\Motor Outcomes\Sensorimotor Function\Sensorimotor and Emotional Processing,1
+Cognitive Outcomes\Motor Outcomes\Sensorimotor Function\Sensorimotor Speed,4
+Cognitive Outcomes\Processing\Processing Speed\Wechsler Digit Symbol Coding Test,15
+Cognitive Outcomes\Processing\Processing Speed\Response Speed,4
+Cognitive Outcomes\Processing\Processing Speed\Speed of Word and Colour Naming,2
+Cognitive Outcomes\Social Cognition\Emotional\Emotion Identification,7
+Cognitive Outcomes\Social Cognition\Emotional\Emotional Intelligence,22
+Cognitive Outcomes\Social Cognition\Emotional\Emotional Memory,2
+Cognitive Outcomes\Social Cognition\Emotional\Emotion Perception,13
+Cognitive Outcomes\Social Cognition\Emotional\Emotion Processing,21
+Cognitive Outcomes\Social Cognition\Emotional\Emotional Prosody Recognition,22
+Cognitive Outcomes\Social Cognition\Emotional\Emotion Recognition,51
+Cognitive Outcomes\Social Cognition\Emotional\Emotion Regulation in Others,1
+Cognitive Outcomes\Social Cognition\Emotional\Emotion Regulation in Self,5
+Cognitive Outcomes\Social Cognition\Metacognition\Metacognitive Awareness,2
+Cognitive Outcomes\Social Cognition\Theory of Mind\Accuracy,1
+Cognitive Outcomes\Social Cognition\Theory of Mind\Affective ToM,3
+Cognitive Outcomes\Social Cognition\Theory of Mind\Bias,1
+Cognitive Outcomes\Social Cognition\Theory of Mind\Cognitive ToM,3
+Study and Sample\Control Group\Other Clinical Controls\Neurological\ADHD,2
+Study and Sample\Control Group\Other Clinical Controls\Neurological\Alzheimer,3
+Study and Sample\Control Group\Other Clinical Controls\Neurological\Autism Spectrum,1
+Study and Sample\Control Group\Other Clinical Controls\Neurological\Brain Injury,1
+Study and Sample\Control Group\Other Clinical Controls\Neurological\Epilepsy,1
+Study and Sample\Control Group\Other Clinical Controls\Neurological\Mild Cognitive Impairment,1
+Study and Sample\Control Group\Other Clinical Controls\Neurological\Narcolepsy,1
+Study and Sample\Control Group\Other Clinical Controls\Physical\Metabolic Syndrome,1
+Study and Sample\Control Group\Other Clinical Controls\Physical\Type 2 Diabetes,4
+Study and Sample\Control Group\Other Clinical Controls\Physical\22q11.2 Deletion Syndrome,1
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Anorexia Nervosa,1
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Antisocial PD,1
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Bipolar Disorder,95
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Borderline PD,1
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Cannabis-Induced Psychosis,1
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Cannabis Use Disorder,3
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Delusional Disorder,3
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Depression,33
+"Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Drug Use Disorder (Opioids, Methamphetamines)",3
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Non-Schizophrenic Psychotic Disorders,8
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Paranoid PD,1
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Psychiatric Disorder (NOS),4
+Study and Sample\Control Group\Other Clinical Controls\Psychiatric\Schizotypal PD,2
+Study and Sample\Control Group\Other Clinical Controls\Risk Sample\Clinical High-Risk,21
+"Study and Sample\Control Group\Other Clinical Controls\Risk Sample\Familial Genetic Risk (Parents, Siblings, Children)",72
+Study and Sample\Control Group\Other Clinical Controls\Risk Sample\Prodromal,4
+Study and Sample\Control Group\Other Clinical Controls\Risk Sample\Ultra High Risk for Psychosis,12
+Factors\Other Biomarkers\Oxidation\SOD Activity\CuZn-Superoxide Dismutase (CuZn-SOD) Activity,2
+Factors\Other Biomarkers\Oxidation\SOD Activity\Manganese Superoxide Dismutase (Mn-SOD) Activity,1
+Factors\Other Biomarkers\Oxidation\SOD Activity\Total Superoxide Dismutase (SOD) Activity,1
+Factors\Other Biomarkers\Oxidation\SOD Activity\Superoxide Dismutase-1 (SOD1),1
+Factors\Blood Markers\Metabolites (Serum)\Lactic Acid\Acetic Acid,1
+Factors\Blood Markers\Metabolites (Serum)\Lactic Acid\Butryic and Isobutryic Acid,2
+Factors\Blood Markers\Metabolites (Serum)\Lactic Acid\Isovaleric Acid,1
+Factors\Blood Markers\Metabolites (Serum)\Lactic Acid\Maleic Acid,1
+Factors\Blood Markers\Metabolites (Serum)\Lactic Acid\Propionic Acid,1
+Factors\Blood Markers\Metabolites (Serum)\Lactic Acid\Valeric Acid,1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Auditory Plasticity Dysfunction,1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Brain-Age Gap,1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Brain pH,1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Cerebellar Function,1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Cerebral Blood Flow,1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Compromised Cholinergic Pathways,1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Disordered Water Homeostasis,1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\DTI-ALPS Index (Glymphatic Activity/Glymphatic Dysfunction),2
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Frontal Lobe Functioning,3
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Frontal Release Signs ,1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Hippocampal Extracellular Free Water (FW),1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Neurological Soft Signs,11
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Rapid Eye Movement Latency (REML),1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Saccades Inhibition,1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Spectroscopic Voxel Tissue Proportions,1
+Factors\Brain Characteristics\Brain Function\Clinical and Physiological Function\Thalamic Hyperperfusion,1
+Factors\Brain Characteristics\Brain Function\Connectivity and Functional Networks\Amplitude of Low-Frequency Fluctuations (ALFF),1
+Factors\Brain Characteristics\Brain Function\Connectivity and Functional Networks\Blood-Brain Barrier Dysfunction,1
+Factors\Brain Characteristics\Brain Function\Connectivity and Functional Networks\Brain Connectivity,16
+Factors\Brain Characteristics\Brain Function\Connectivity and Functional Networks\Brain Current Density,1
+Factors\Brain Characteristics\Brain Function\Connectivity and Functional Networks\Brain Degree Centrality,2
+Factors\Brain Characteristics\Brain Function\Connectivity and Functional Networks\Centrality in the Dorsal Posterior Cingulate Cortex (dPCC),1
+Factors\Brain Characteristics\Brain Function\Connectivity and Functional Networks\Executive Control Network,1
+Factors\Brain Characteristics\Brain Function\Connectivity and Functional Networks\Functional Connectivity,14
+Factors\Brain Characteristics\Brain Function\Connectivity and Functional Networks\Regional Homogeneity ,2
+Factors\Brain Characteristics\Brain Function\Cortical Activation\Auditory Cortex,1
+Factors\Brain Characteristics\Brain Function\Cortical Activation\Posterior Parietal Cortex,1
+Factors\Brain Characteristics\Brain Function\Cortical Activation\Sensorimotor Cortex,1
+Factors\Brain Characteristics\Brain Function\Cortical Activation\Temporoparietal Junction,1
+Factors\Brain Characteristics\Brain Function\Electrophysiology and ERP\Amplitude of Location MMN,2
+Factors\Brain Characteristics\Brain Function\Electrophysiology and ERP\Early Auditory Information Processing (EAP),1
+Factors\Brain Characteristics\Brain Function\Electrophysiology and ERP\EEG Pathology,6
+Factors\Brain Characteristics\Brain Function\Electrophysiology and ERP\Frontal Slow-Wave Activity,1
+Factors\Brain Characteristics\Brain Function\Electrophysiology and ERP\Gamma Noise Power,1
+Factors\Brain Characteristics\Brain Function\Electrophysiology and ERP\Gamma Synchrony,1
+Factors\Brain Characteristics\Brain Function\Electrophysiology and ERP\Mismatch Negativity (MMN),17
+Factors\Brain Characteristics\Brain Function\Electrophysiology and ERP\Motion-Related Delta Activity,1
+Factors\Brain Characteristics\Brain Function\Electrophysiology and ERP\Sensory Gating,3
+Factors\Brain Characteristics\Brain Function\Task and Region-Specific Activation\Brain Region Activation,49
+Factors\Brain Characteristics\Brain Function\Task and Region-Specific Activation\Cue Identification,1
+Factors\Brain Characteristics\Brain Function\Task and Region-Specific Activation\Inferior Parietal Lobule Dysfunction,1
+Factors\Brain Characteristics\Brain Function\Task and Region-Specific Activation\Intracortical Facilitation (ICF) - Glutamatergic Facilitation,1
+Factors\Brain Characteristics\Brain Function\Task and Region-Specific Activation\Medial Temporal Lobe Abnormalities,1
+Factors\Brain Characteristics\Brain Function\Task and Region-Specific Activation\Reduced Prefrontal Activation,1
+Factors\Brain Characteristics\Brain Function\Task and Region-Specific Activation\Target-Related Brain Activity,1
+Factors\Brain Characteristics\Brain Structure\Change and Abnormalities\Bilateral Fractional Anisotropy Reductions in the Pregenual and Dorsal Cingulum Bundle,1
+Factors\Brain Characteristics\Brain Structure\Change and Abnormalities\Bilateral Mean Diffusivity Increases in the Dorsal Cingulum Bundle,1
+Factors\Brain Characteristics\Brain Structure\Change and Abnormalities\Brain Structural Changes,14
+Factors\Brain Characteristics\Brain Structure\Change and Abnormalities\Brain Volume Change,11
+Factors\Brain Characteristics\Brain Structure\Change and Abnormalities\Cerebellar Structural Abnormalities,4
+Factors\Brain Characteristics\Brain Structure\Change and Abnormalities\Corpus Callosum (CC) Abnormalities,2
+Factors\Brain Characteristics\Brain Structure\Change and Abnormalities\Cortical and Subcortical Abnormalities,2
+Factors\Brain Characteristics\Brain Structure\Change and Abnormalities\Cortical Area Changes,2
+Factors\Brain Characteristics\Brain Structure\Change and Abnormalities\DTI Abnormalities of the Fornix,1
+Factors\Brain Characteristics\Brain Structure\Change and Abnormalities\Grey Matter Alterations,1
+Factors\Brain Characteristics\Brain Structure\Change and Abnormalities\White Matter Abnormalities,11
+Factors\Brain Characteristics\Brain Structure\Cortical Surface Features\Cortical Curvature,1
+Factors\Brain Characteristics\Brain Structure\Cortical Surface Features\Cortical Surface Area,1
+Factors\Brain Characteristics\Brain Structure\Cortical Surface Features\Cortical Thickness,18
+Factors\Brain Characteristics\Brain Structure\Cortical Surface Features\Gyrification,1
+Factors\Brain Characteristics\Brain Structure\Cortical Surface Features\Sulcal Depth,1
+Factors\Brain Characteristics\Brain Structure\Density and Thickness\Grey Matter Density,13
+Factors\Brain Characteristics\Brain Structure\Volume\Amygdala Volume,3
+Factors\Brain Characteristics\Brain Structure\Volume\Brain Volume,35
+Factors\Brain Characteristics\Brain Structure\Volume\Cholinergic Basal Forebrain Volume,1
+Factors\Brain Characteristics\Brain Structure\Volume\Cortical Volume,5
+Factors\Brain Characteristics\Brain Structure\Volume\Grey Matter Volume,26
+Factors\Brain Characteristics\Brain Structure\Volume\Hippocampal Volume,19
+Factors\Brain Characteristics\Brain Structure\Volume\Orbitofrontal Cortex Volume,1
+Factors\Brain Characteristics\Brain Structure\Volume\Pituitary Gland Volume,1
+Factors\Brain Characteristics\Brain Structure\Volume\Prefrontal Cortex Volume,2
+Factors\Brain Characteristics\Brain Structure\Volume\Subcortical volume,1
+Factors\Brain Characteristics\Brain Structure\Volume\Thalamus Volume,2
+Factors\Brain Characteristics\Brain Structure\Volume\White Matter Volume,18
+Factors\Functioning and Quality of Life\Occupational Functioning\Working Status\Hours of On Job Supports,1
+Factors\Functioning and Quality of Life\Occupational Functioning\Working Status\Hours Worked,2
+Factors\Functioning and Quality of Life\Occupational Functioning\Working Status\Number of Job Contacts,1
+Factors\Functioning and Quality of Life\Occupational Functioning\Working Status\Type of Employment,1
+Factors\Functioning and Quality of Life\Occupational Functioning\Working Status\Wages Earned,3
+Factors\Functioning and Quality of Life\Occupational Functioning\Working Status\Weeks Worked,1
+Factors\Genetic\SNPs\General SNP Mentions\ACT Allele Frequencies,1
+Factors\Genetic\SNPs\General SNP Mentions\ACT Genotypes,1
+Factors\Genetic\SNPs\General SNP Mentions\SNP Alleles,2
+Factors\Genetic\SNPs\General SNP Mentions\SNP8 (C allele),1
+Factors\Genetic\SNPs\General SNP Mentions\SNP9 (G allele),1
+Factors\Genetic\SNPs\General SNP Mentions\SNP10 (Ser),1
+Factors\Genetic\SNPs\Gene-Linked SNPs\5-HT2A T102C Polymorphism,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\ACE I/D polymorphism,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\AKT1 rs2494732,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\ApoE Gene Polymorphism,3
+Factors\Genetic\SNPs\Gene-Linked SNPs\BDNF Gene Polymorphism (Val66Met; rs6265),8
+Factors\Genetic\SNPs\Gene-Linked SNPs\CACNA1C gene polymorphism,2
+Factors\Genetic\SNPs\Gene-Linked SNPs\CHRM1 Genetic Polymorphisms,3
+Factors\Genetic\SNPs\Gene-Linked SNPs\COMT Gene Polymorphism (Val158Met; rs4680; rs165599),10
+Factors\Genetic\SNPs\Gene-Linked SNPs\CNR1 Genetic Polymorphisms,3
+Factors\Genetic\SNPs\Gene-Linked SNPs\CYP1A2,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\CYP2C9,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\CYP2C19,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\CYP2D6 genetic polymorphism,2
+Factors\Genetic\SNPs\Gene-Linked SNPs\CYP3A5,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\DAOA Variation,1
+"Factors\Genetic\SNPs\Gene-Linked SNPs\DBH (19bp Ins/Del, rs1989787, rs1611115)",1
+Factors\Genetic\SNPs\Gene-Linked SNPs\DISC1 Gene Polymorphism,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\DRD2 genetic polymorphism,2
+Factors\Genetic\SNPs\Gene-Linked SNPs\DRD3 genetic polymorphism,2
+Factors\Genetic\SNPs\Gene-Linked SNPs\DTNBP1 Genetic Polymorphisms,2
+Factors\Genetic\SNPs\Gene-Linked SNPs\Erythropoietin receptor genotypes,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\GRM3 Genetic Polymorphisms,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\HTR2A genetic polymorphism,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\LASP1 rs979607,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\MTHFR Gene Polymorphism (C677T; rs1801133),3
+Factors\Genetic\SNPs\Gene-Linked SNPs\NDE1 rs2242549 SNP,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\NMDA Receptor Polymorphism,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\NR4A2 Genetic Polymorphisms,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\NRGN Genetic Polymorphisms,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\OXTR polymorphism,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\PRNP Polymorphism (M129V),1
+Factors\Genetic\SNPs\Gene-Linked SNPs\SCN2A Genetic Polymorphisms,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\SLC39A8,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\TCF4 rs2958182,2
+Factors\Genetic\SNPs\Gene-Linked SNPs\TNF-α Polymorphism (-1031T/C),1
+Factors\Genetic\SNPs\Gene-Linked SNPs\TRAX Gene SNPs,1
+Factors\Genetic\SNPs\Gene-Linked SNPs\ZNF804A Polymorphism,2
+Factors\Genetic\SNPs\Specialised SNPs\DAT 3'UTR VNTR,1
+Factors\Genetic\SNPs\Specialised SNPs\DBH'5 -Ins/Del Distributions,1
+Factors\Genetic\SNPs\Specialised SNPs\Deletion Burden,1
+Factors\Genetic\SNPs\Specialised SNPs\MiRSNPs,1
+Factors\Genetic\SNPs\Specialised SNPs\S100B gene polymorphisms,1
+Factors\Genetic\SNPs\Specialised SNPs\SNPs at the 22q11.2 region,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP CC1a rs1049437,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP CCS3 rs2461491,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs707132,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs737865,2
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs834830,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs1006737,2
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs1011313,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs1108580,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs1150114,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs1150143,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs1264323,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs1702294,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs2018916,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs2175263,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs2267641,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs2473938,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs3019332,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs3131296,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs3800373,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs4275659,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs4906844,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs6466056,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs6904071,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs6932590,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs7990916,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs8098760,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs9404453,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs9398171,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs9960767,3
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs10189857,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs11156875,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs11663602,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs11885093,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs12670234,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs12807809,2
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs13107325,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs13219354,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs17086492,1
+Factors\Genetic\SNPs\Specific SNPs (rs IDs)\SNP rs17795324,1
+Factors\Inflammation and Immune System\Inflammation\Adhesion Molecules\ CR3,1
+Factors\Inflammation and Immune System\Inflammation\Adhesion Molecules\ICAM-1,3
+Factors\Inflammation and Immune System\Inflammation\Adhesion Molecules\ LFA1,1
+Factors\Inflammation and Immune System\Inflammation\Adhesion Molecules\MADCAM,1
+Factors\Inflammation and Immune System\Inflammation\Adhesion Molecules\NCAD,1
+Factors\Inflammation and Immune System\Inflammation\Adhesion Molecules\P-Selectin (PSEL),2
+Factors\Inflammation and Immune System\Inflammation\Adhesion Molecules\Selectin Levels,1
+Factors\Inflammation and Immune System\Inflammation\Adhesion Molecules\VCAM-1,4
+Factors\Inflammation and Immune System\Inflammation\Cell Types and Counts\Basophils,1
+Factors\Inflammation and Immune System\Inflammation\Cell Types and Counts\Eosinophils,1
+Factors\Inflammation and Immune System\Inflammation\Cell Types and Counts\Leukocyte,4
+Factors\Inflammation and Immune System\Inflammation\Cell Types and Counts\Lymphocyte,8
+Factors\Inflammation and Immune System\Inflammation\Cell Types and Counts\Monocyte,4
+Factors\Inflammation and Immune System\Inflammation\Cell Types and Counts\Neutrophils,8
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\APRIL,1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\BAFF,1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\Epidermal Growth Factor (EGF),1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\GM-CSF,1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\Growth Differentiation Factor-15 (GDF-15),1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IFNα,1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IFN-γ,9
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IGF-1,1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IL-1α,2
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IL-1β,5
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IL-2,1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IL-4,7
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IL-5,1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IL-6,19
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IL-8,17
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IL-10,14
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IL-12,2
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IL-13,1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IL-17A,1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\IL-18,3
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\Vascular Endothelial Growth Factor (VEGF),4
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\TRAIL,1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\Transforming Growth Factor β1 (TGF-β1),1
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\Tumor Necrosis Factor,15
+Factors\Inflammation and Immune System\Inflammation\Cytokines and Growth Factors\FGF-5,1
+Factors\Inflammation and Immune System\Inflammation\Chemokines\CXCL6,1
+Factors\Inflammation and Immune System\Inflammation\Chemokines\CXCL11,1
+Factors\Inflammation and Immune System\Inflammation\Chemokines\Eotaxin,8
+Factors\Inflammation and Immune System\Inflammation\Chemokines\GROα,3
+Factors\Inflammation and Immune System\Inflammation\Chemokines\IP-10/CXCL10,4
+Factors\Inflammation and Immune System\Inflammation\Chemokines\MCP-1,4
+Factors\Inflammation and Immune System\Inflammation\Chemokines\MCP-3,1
+Factors\Inflammation and Immune System\Inflammation\Chemokines\MCP-4,1
+Factors\Inflammation and Immune System\Inflammation\Chemokines\MIG/CXCL9,1
+Factors\Inflammation and Immune System\Inflammation\Chemokines\MIP-1α,2
+Factors\Inflammation and Immune System\Inflammation\Chemokines\MIP-1β,2
+Factors\Inflammation and Immune System\Inflammation\Chemokines\MIP-3α,1
+Factors\Inflammation and Immune System\Inflammation\Chemokines\RANTES,1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\A2M (Alpha-2-Macroglobulin),2
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\BD-1,2
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\BD-2,2
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\C-Reactive Protein,22
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\Chitinase-3-like Protein 1 (YKL-40),1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\Dickkopf-Related Protein 1 (DKK1),1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\ENO2,1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\Furin,1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\GFAP,1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\High Mobility Group Box 1 (HMGB1),1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\HNP-13,2
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\JAMA,1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\Kappa (KOR),1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\Monocyte Chemoattractant Protein 1 (MCP-1),1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\Mu (MOR),1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\SAA3,1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\Serum Amyloid A (SAA),1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\sIL-2R,1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\SDF-1α,1
+Factors\Inflammation and Immune System\Inflammation\Other Immune and Inflammatory Markers\TLR4 Expression on CD14+Monocytes,1
+Factors\Inflammation and Immune System\Inflammation\Senescence-Associated Secretory Phenotype (SASP) Components\Diniz et al. SASP 11 Components,1
+Factors\Inflammation and Immune System\Inflammation\Senescence-Associated Secretory Phenotype (SASP) Components\SenMayo 35 Components,1
+Factors\Inflammation and Immune System\Inflammation\Senescence-Associated Secretory Phenotype (SASP) Components\TGN SASP 36 Components,1
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Motor,8
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Balance,1
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Involuntary Movements,1
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Motor Abnormalities,2
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Primitive Reflexes,1
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Psychomotor Retardation Index (PMRI) ,1
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Psychomotor Poverty,2
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Tardive Akathisia,1
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Tardive Dyskinesia,7
+Factors\Psychopathology\Illness Characteristics\Clinical Stage\Chronicity,3
+Factors\Psychopathology\Illness Characteristics\Clinical Stage\First Episode,6
+Factors\Psychopathology\Illness Characteristics\Clinical Stage\Relapse,11
+Factors\Psychopathology\Illness Characteristics\Clinical Stage\Remission Status,39
+Factors\Psychopathology\Illness Characteristics\Clinical Stage\Treatment Resistance,15
+Factors\Psychopathology\Illness Characteristics\Illness Duration\Age at Onset,241
+Factors\Psychopathology\Illness Characteristics\Illness Duration\Age of First Hospitalisation,21
+Factors\Psychopathology\Illness Characteristics\Illness Duration\Duration of Prodrome Period,2
+Factors\Psychopathology\Illness Characteristics\Illness Duration\Duration of Untreated Psychosis,85
+Factors\Psychopathology\Illness Characteristics\Illness Duration\Time Since Diagnosis,1
+Factors\Psychopathology\Illness Characteristics\Illness Duration\Time Since First Hospitalisation,1
+Factors\Psychopathology\Illness Characteristics\Patient Status\Inpatient,2
+Factors\Psychopathology\Illness Characteristics\Patient Status\Outpatient,3
+Factors\Psychopathology\Illness Characteristics\Specific Schizophrenia Diagnosis\Kraepelinian Schizophrenia,1
+Factors\Psychopathology\Illness Characteristics\Specific Schizophrenia Diagnosis\Schizoaffective Subtype,4
+Factors\Psychopathology\Symptoms\Disorganised Symptoms\Disorganisation Symptoms,34
+Factors\Psychopathology\Symptoms\Disorganised Symptoms\Formal Thought Disorder,21
+Factors\Psychopathology\Symptoms\Disorganised Symptoms\Inappropriate Affect,2
+Factors\Psychopathology\Symptoms\Negative Symptoms\Anhedonia,16
+Factors\Psychopathology\Symptoms\Negative Symptoms\Alexithymia,5
+Factors\Psychopathology\Symptoms\Negative Symptoms\Alogia,9
+Factors\Psychopathology\Symptoms\Negative Symptoms\Amotivation,4
+Factors\Psychopathology\Symptoms\Negative Symptoms\Anergia ,2
+Factors\Psychopathology\Symptoms\Negative Symptoms\Apathy,9
+Factors\Psychopathology\Symptoms\Negative Symptoms\Avolition,9
+Factors\Psychopathology\Symptoms\Negative Symptoms\Blunted Affect,10
+Factors\Psychopathology\Symptoms\Negative Symptoms\Deficit Syndrome,9
+Factors\Psychopathology\Symptoms\Negative Symptoms\Disinterest/Interest,1
+Factors\Psychopathology\Symptoms\Negative Symptoms\Emotional Withdrawal ,1
+Factors\Psychopathology\Symptoms\Negative Symptoms\Expressive Deficit ,8
+Factors\Psychopathology\Symptoms\Negative Symptoms\Flat Affect,4
+Factors\Psychopathology\Symptoms\Negative Symptoms\Negative PANSS Score,174
+Factors\Psychopathology\Symptoms\Negative Symptoms\Poverty Symptoms,4
+Factors\Psychopathology\Symptoms\Positive Symptoms\Auditory Verbal Hallucinations,4
+Factors\Psychopathology\Symptoms\Positive Symptoms\Bizarre Behaviour,2
+Factors\Psychopathology\Symptoms\Positive Symptoms\Delusions,13
+Factors\Psychopathology\Symptoms\Positive Symptoms\Excitative Symptoms,6
+Factors\Psychopathology\Symptoms\Positive Symptoms\Hallucinations,15
+Factors\Psychopathology\Symptoms\Positive Symptoms\Magical Ideation,1
+Factors\Psychopathology\Symptoms\Positive Symptoms\Olfactory Hallucinations,1
+Factors\Psychopathology\Symptoms\Positive Symptoms\Ideas and Delusions of Reference,2
+Factors\Psychopathology\Symptoms\Positive Symptoms\Positive PANSS Score,172
+Factors\Psychopathology\Symptoms\Positive Symptoms\Positive Thought Disorder,5
+Factors\Psychopathology\Symptoms\Positive Symptoms\Psychotic Dimension,3
+Factors\Psychopathology\Symptoms\Positive Symptoms\Reality Distortion Symptom,6
+Factors\Signalling Molecules\Hormones\Cortisol\Afternoon Cortisol Levels,1
+Factors\Signalling Molecules\Hormones\Cortisol\Cortisol Awakening Response,1
+Factors\Signalling Molecules\Hormones\Cortisol\Cortisol Levels During the Day,1
+Factors\Signalling Molecules\Hormones\Cortisol\Post-Dexamethasone Cortisol,1
+Factors\Signalling Molecules\Hormones\Insulin-Like Growth Factor (IGF) System\IGFBP-1,1
+Factors\Signalling Molecules\Hormones\Insulin-Like Growth Factor (IGF) System\IGFBP-3,1
+Factors\Signalling Molecules\Hormones\Insulin-Like Growth Factor (IGF) System\IGFBP-7,1
+Factors\Signalling Molecules\Hormones\Neurotrophic Factors\Glial Cell-Line Derived Neurotrophic Factor (GDNF),2
+Factors\Signalling Molecules\Hormones\Neurotrophic Factors\Nerve Growth Factor (NGF-β),1
+Factors\Signalling Molecules\Hormones\Neurotrophic Factors\Serum BDNF,24
+Factors\Signalling Molecules\Hormones\Sex Hormones\Estradiol Levels,2
+Factors\Signalling Molecules\Hormones\Sex Hormones\Follicle Stimulating Hormone (FSH) Levels,1
+Factors\Signalling Molecules\Hormones\Sex Hormones\Luteinising Hormone (LH) Levels ,1
+Factors\Signalling Molecules\Hormones\Sex Hormones\Progesterone Levels,1
+Factors\Signalling Molecules\Hormones\Sex Hormones\Testosterone Levels,1
+Factors\Signalling Molecules\Hormones\Thyroid Hormones\Free Thyroxine Levels,4
+Factors\Signalling Molecules\Hormones\Thyroid Hormones\Thyroid Stimulating Hormone (TSH) Levels,4
+Factors\Signalling Molecules\Hormones\Thyroid Hormones\Total Triiodothyronine,2
+Factors\Signalling Molecules\Hormones\Thyroid Hormones\Free Triiodothyronine,2
+Factors\Signalling Molecules\Hormones\Thyroid Hormones\Total Thyroxine,2
+Factors\Substance Use\Cannabis\Cannabis Related Shape Differences in Brain\In Globus Pallidus,1
+Factors\Substance Use\Cannabis\Cannabis Related Shape Differences in Brain\In Striatum,1
+Factors\Substance Use\Cannabis\Cannabis Related Shape Differences in Brain\In Thalamus,1
+Factors\Substance Use\Tobacco\Smoking\Smoking (Current),58
+Factors\Substance Use\Tobacco\Smoking\Smoking (Historical),19
+Factors\Substance Use\Tobacco\Smoking\Smoking Per Day,5
+Factors\Treatment Characteristics\Medication\Anticholinergic Medication\Anticholinergic Activity,3
+Factors\Treatment Characteristics\Medication\Anticholinergic Medication\Anticholinergic Burden of Psychiatric Medications,7
+Factors\Treatment Characteristics\Medication\Anticholinergic Medication\Anticholinergic Cognitive Burden,10
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Adverse Effects of Antipsychotics,30
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Dose,332
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Type,27
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Responders,3
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Treatment Duration,27
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Long Acting Injectable (LAI),2
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Number of Antipsychotics Taken,6
+Factors\Treatment Characteristics\Medication\Any Psychotropic Medication\Antidepressant,27
+Factors\Treatment Characteristics\Medication\Any Psychotropic Medication\Anticonvulsants,7
+Factors\Treatment Characteristics\Medication\Any Psychotropic Medication\Benzodiazepine,30
+Factors\Treatment Characteristics\Medication\Any Psychotropic Medication\Lithium,7
+Factors\Treatment Characteristics\Medication\Any Psychotropic Medication\Mood Stabilisers,13
+Factors\Treatment Characteristics\Medication\Any Psychotropic Medication\Nalorphine,1
+Factors\Treatment Characteristics\Medication\Any Psychotropic Medication\Tranquilliser Use,3
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\BACS\BACS Global Score,42
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\MATRICS Consensus Cognitive Battery (MCCB)\Modified MCCB (no social cognition),3
+Cognitive Outcomes\Cognitive Performance \Cognitive Batteries\MATRICS Consensus Cognitive Battery (MCCB)\Overall Cognition (MCCB),49
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Motor\Anticipation of Movement,1
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Motor\Gait Control,1
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Motor\Grip Strength,2
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Motor\Infant Motor Development,1
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Motor\Socio-Motor Performance,1
+Factors\Physical Health\Physical Comorbidity\Movement Disorder\Motor\Psychomotor Retardation,1
+Factors\Psychopathology\Symptoms\Negative Symptoms\Anhedonia\Physical Anhedonia,3
+Factors\Psychopathology\Symptoms\Negative Symptoms\Anhedonia\Social Anhedonia,3
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Adverse Effects of Antipsychotics\Akathisia,3
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Adverse Effects of Antipsychotics\Anticholinergic Burden,9
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Adverse Effects of Antipsychotics\Extrapyramidal Side Effect,13
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Adverse Effects of Antipsychotics\Parkinsonism,6
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Dose\Antipsychotic (Chlorpromazine Equivalent),300
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Dose\Antipsychotic (Olanzapine Equivalant),5
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Dose\Dopaminergic Burden (CPZ eq),1
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Type\Clozapine Use,20
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Type\Olanzapine Use,8
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Type\Risperidone Use,4
+Factors\Treatment Characteristics\Medication\Any Psychotropic Medication\Benzodiazepine\Benzodiazepine Equivalents,17
+Factors\Treatment Characteristics\Medication\Any Psychotropic Medication\Benzodiazepine\Benzodiazepine Long Term Administration,2
+Factors\Treatment Characteristics\Medication\Any Psychotropic Medication\Benzodiazepine\Benzodiazepine Use (Current),4
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Type\Clozapine Use\Change in Clozapine Dose,1
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Type\Clozapine Use\Clozapine Plasmatic Level,1
+Factors\Treatment Characteristics\Medication\Antipsychotic Medication\Antipsychotic Type\Clozapine Use\N-desmethylclozapine Level,1

@@ -1,0 +1,3 @@
+category_type,mean_study_per_cat,sd_study_per_cat,median_study_per_cat,min_study_per_cat,max_study_per_cat,q1_study_per_cat,q3_study_per_cat,mean_cat_per_study,sd_cat_per_study,median_cat_per_study
+factors,250.0,317.6965926792417,115.0,6,1020,53.0,266.0,2.9049897470950103,1.469664426284653,3.0
+outcomes,373.4375,286.48326739968604,367.5,40,1049,117.0,489.0,4.084073820915926,2.2416677944563275,4.0

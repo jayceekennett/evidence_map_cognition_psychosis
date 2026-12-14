@@ -1,0 +1,1059 @@
+factor,n_studies
+Blood Markers,34
+Metabolites (Serum),6
+Lactic Acid,3
+Acetic Acid,1
+Butryic and Isobutryic Acid,2
+Isovaleric Acid,1
+Maleic Acid,1
+Propionic Acid,1
+Valeric Acid,1
+1-Methylhistidine,1
+2-Oxoarginine,1
+2-Thiopheneacrylic acid,1
+(3Z)-Phytochromobilin,1
+5-Methylthioadenosine,1
+13-eicosenoic acid,1
+"17-Methyl-18-norandrosta-4,13(17)-dien-3-one (MNDO)",1
+Arg Gln Ile,1
+Asp Lys Lys,1
+Aspartate,1
+β2-microglobulin,1
+Blood Urea Nitrogen,1
+Cadiamine,1
+Creatine,2
+Cystatin,1
+Ergothioneine,1
+Galalpha1-4Galbeta-Cer(d18:1/16:0) (GGC),1
+Glycerophosphocholine,2
+Glycerophosphoethanolamine,1
+HDD,1
+Hexazinone,1
+Iodoform,1
+Lysyl-Tyrosyl-Lysine,1
+MG(0:0/18:0/0:0),1
+MND,1
+MPIE,1
+Myo-inositol,1
+Myxalamid A,1
+N-acetylaspartate,1
+N-acetylaspartylglutamate,1
+N-Acetylserotonin,1
+N-acetyl-S-farnesyl-L-Cysteine,1
+N-docosahexaenoyl GABA,1
+N-methylundec-10- enamide (ME),1
+N-oleoyl methionine,1
+NDI,1
+Norathyriol,1
+"PE(20:5(5Z,8Z,11Z,14Z,17Z)/0:0)",1
+Phosphocholine,2
+Phosphocreatine,1
+Phosphoethanolamine,1
+Phospholipid metabolism,1
+PS (13:0/12:0),1
+Pseudoargiopinin III,1
+Pseudopelletierine,1
+S-Farnesyl Thioacetic Acid,1
+S-Lactoylglutathione,1
+Serine,1
+Serratanidine,1
+Taurine,1
+TCA,1
+Theobromine,1
+Thr Lys Lys,1
+"Trans-2,3,4-Trimethoxycinnamate",1
+Uric Acid,2
+Val Val,1
+Vitamin Levels,11
+Ferritin,1
+Iron,1
+Serum Folate,1
+Transferrin,1
+Vitamin B7,1
+Vitamin B12,1
+Vitamin D,7
+Bilirubin Levels,2
+Complete Blood Count (CBC),1
+C-Terminal Cross-Linking Telopeptide Of Type I Collagen (CTX),1
+Eicosapentaenoic Acid (EPA),1
+Erythrocyte Membrane Fatty Acid Levels,1
+Homocysteine Levels,5
+Hyperhomocysteinemia,1
+Maternal Hemogblobin (Hb),1
+Neutrophil Gelatinase-Associated Lipocalin (NGAL),2
+Osteocalcin (OCN),1
+Osteopontin (OPN),1
+Oxy-Hemoglobin (Oxy-Hb),3
+Plasma Pentosidine,1
+Procollagen Type I N-Terminal Propeptide (PINP),1
+Sex Hormone Binding Globulin (SHBG),1
+Telomere Length,3
+Brain Characteristics,266
+Brain Function,143
+Clinical and Physiological Function,28
+Auditory Plasticity Dysfunction,1
+Brain-Age Gap,1
+Brain pH,1
+Cerebellar Function,1
+Cerebral Blood Flow,1
+Compromised Cholinergic Pathways,1
+Disordered Water Homeostasis,1
+DTI-ALPS Index (Glymphatic Activity/Glymphatic Dysfunction),2
+Frontal Lobe Functioning,3
+Frontal Release Signs,1
+Hippocampal Extracellular Free Water (FW),1
+Neurological Soft Signs,11
+Rapid Eye Movement Latency (REML),1
+Saccades Inhibition,1
+Spectroscopic Voxel Tissue Proportions,1
+Thalamic Hyperperfusion,1
+Connectivity and Functional Networks,30
+Amplitude of Low-Frequency Fluctuations (ALFF),1
+Blood-Brain Barrier Dysfunction,1
+Brain Connectivity,16
+Brain Current Density,1
+Brain Degree Centrality,2
+Centrality in the Dorsal Posterior Cingulate Cortex (dPCC),1
+Executive Control Network,1
+Functional Connectivity,14
+Regional Homogeneity,2
+Cortical Activation,8
+Auditory Cortex,1
+Posterior Parietal Cortex,1
+Sensorimotor Cortex,1
+Temporoparietal Junction,1
+Electrophysiology and ERP,30
+Amplitude of Location MMN,2
+Early Auditory Information Processing (EAP),1
+EEG Pathology,6
+Frontal Slow-Wave Activity,1
+Gamma Noise Power,1
+Gamma Synchrony,1
+Mismatch Negativity (MMN),17
+Motion-Related Delta Activity,1
+Sensory Gating,3
+Task and Region-Specific Activation,54
+Brain Region Activation,49
+Cue Identification,1
+Inferior Parietal Lobule Dysfunction,1
+Intracortical Facilitation (ICF) - Glutamatergic Facilitation,1
+Medial Temporal Lobe Abnormalities,1
+Reduced Prefrontal Activation,1
+Target-Related Brain Activity,1
+Brain Structure,143
+Change and Abnormalities,42
+Bilateral Fractional Anisotropy Reductions in the Pregenual and Dorsal Cingulum Bundle,1
+Bilateral Mean Diffusivity Increases in the Dorsal Cingulum Bundle,1
+Brain Structural Changes,14
+Brain Volume Change,11
+Cerebellar Structural Abnormalities,4
+Corpus Callosum (CC) Abnormalities,2
+Cortical and Subcortical Abnormalities,2
+Cortical Area Changes,2
+DTI Abnormalities of the Fornix,1
+Grey Matter Alterations,1
+White Matter Abnormalities,11
+Cortical Surface Features,23
+Cortical Curvature,1
+Cortical Surface Area,1
+Cortical Thickness,18
+Gyrification,1
+Sulcal Depth,1
+Density and Thickness,17
+Grey Matter Density,13
+Volume,83
+Amygdala Volume,3
+Brain Volume,35
+Cholinergic Basal Forebrain Volume,1
+Cortical Volume,5
+Grey Matter Volume,26
+Hippocampal Volume,19
+Orbitofrontal Cortex Volume,1
+Pituitary Gland Volume,1
+Prefrontal Cortex Volume,2
+Subcortical volume,1
+Thalamus Volume,2
+White Matter Volume,18
+Cerebral Cortical Structures,5
+Cerebrospinal Fluid,2
+Corona Radiata,1
+Fractional Anisotropy (FA),20
+Length of Lateral Sulcus,1
+Mean Diffusivity,2
+Orbitofrontal Surface Morphology,1
+Prefrontal Cortex,3
+Structural Connectivity,2
+Ventricle-Brain Ratio (VBR),1
+White Matter Structure,25
+White Matter Tracts,7
+Communication,6
+Communication Skills,4
+Context Communication,1
+Conversational Communication,1
+Linguistic,1
+Paralinguistic,1
+Demographics,1020
+Education,603
+Achievement Test Scores (Grades 1-12),2
+Highest Level of Education,17
+Premorbid School Performance,4
+SAT/PSAT Scores,1
+Years of Education,89
+Family History,31
+Family History of Major Psychiatric Disorders,11
+Family History of Psychosis,26
+Family History of Sociopathy,1
+Parental Factors,63
+Maternal Age,1
+Maternal Education,20
+Parental Education,19
+Parental Socioeconomic Status,24
+Paternal Age,1
+Paternal Education,14
+Socioeconomic Status,72
+Housing and Living Situation,23
+Living in Certain Areas,4
+Social Class,4
+Work Income,4
+Age,896
+Ethnicity/Race,127
+Gender/Sex,730
+Mobile Phone Ownership,1
+Religion,1
+Urbanicity,6
+Functioning and Quality of Life,354
+Daily Activity,20
+Activities of Community Living,1
+Activities of Daily Living,8
+Engagement in Activities,1
+Recreational Engagement,1
+Disability,39
+Mobility,4
+Needs for Care,2
+Personal Care Disability,5
+Physical Functioning,13
+Psychiatric Disability,1
+Self-Care,15
+Self-Reported Disability,2
+Occupational Functioning,77
+Working Status,3
+Hours of On Job Supports,1
+Hours Worked,2
+Number of Job Contacts,1
+Type of Employment,1
+Wages Earned,3
+Weeks Worked,1
+Employment Status,60
+Getting Preferred Job,1
+Number of Days Worked in the Past 30 Days,1
+Occupation,8
+Unemployment,3
+Work Adjustment,3
+Work Skills,3
+Working Time,4
+Premorbid Adjustment,47
+Premorbid Adjustment in Childhood,2
+Premorbid Adjustment in Early Adolescence,1
+Premorbid Adjustment in Late Adolescence,1
+Premorbid Adjustment in Adulthood,1
+Social Functioning,188
+Communication Functioning,7
+Community Functioning,19
+Family Functioning,4
+Academic Functioning,7
+Everyday Functioning,20
+Financial Functioning,6
+Functional Impairment,4
+Global Functioning,102
+Independent Living,27
+Psychological Functioning,14
+Quality of Life,45
+Genetic,147
+Gene Regulation,6
+DNA Methylation Levels,2
+miRNA,2
+miR-195,1
+MRNA,1
+Genes,106
+5-HTR2A,1
+AJUBA,1
+ANK3,1
+BASP1,1
+C4A,1
+C9orf135,1
+CCNE1,1
+CHRNA4,1
+CHRNA7,1
+CHRNB2,1
+CNNM2,1
+CNR1,1
+COMT,12
+CSMD1,2
+DAOA,1
+DBH,1
+DISC1,2
+DNA Repair,1
+DOCK4,1
+DTNBP1,2
+GRASP,1
+GRM5,1
+HCN1,1
+HTF9C,1
+KCNQ1,1
+KIF15,1
+LIF,1
+Lissencephaly-Related Genes,1
+MIR137,1
+NEDD4,1
+Neuritin 1,1
+NOS1,1
+NR4A2,1
+NRG1,3
+NRG3,2
+NRGN,1
+NRN1,1
+OR13C9,1
+PHC1,1
+PPP3CC,1
+PTPN5,1
+RELNSAT6,1
+RGS4,1
+SCN2A,1
+SLC6A3,1
+SNAP-25,1
+Sult4A1,1
+TNF-α,2
+VLDLR,1
+ZDHHC8,1
+SNPs,81
+General SNP Mentions,4
+ACT Allele Frequencies,1
+ACT Genotypes,1
+SNP Alleles,2
+SNP8 (C allele),1
+SNP9 (G allele),1
+SNP10 (Ser),1
+Gene-Linked SNPs,58
+5-HT2A T102C Polymorphism,1
+ACE I/D polymorphism,1
+AKT1 rs2494732,1
+ApoE Gene Polymorphism,3
+BDNF Gene Polymorphism (Val66Met; rs6265),8
+CACNA1C gene polymorphism,2
+CHRM1 Genetic Polymorphisms,3
+COMT Gene Polymorphism (Val158Met; rs4680; rs165599),10
+CNR1 Genetic Polymorphisms,3
+CYP1A2,1
+CYP2C9,1
+CYP2C19,1
+CYP2D6 genetic polymorphism,2
+CYP3A5,1
+DAOA Variation,1
+"DBH (19bp Ins/Del, rs1989787, rs1611115)",1
+DISC1 Gene Polymorphism,1
+DRD2 genetic polymorphism,2
+DRD3 genetic polymorphism,2
+DTNBP1 Genetic Polymorphisms,2
+Erythropoietin receptor genotypes,1
+GRM3 Genetic Polymorphisms,1
+HTR2A genetic polymorphism,1
+LASP1 rs979607,1
+MTHFR Gene Polymorphism (C677T; rs1801133),3
+NDE1 rs2242549 SNP,1
+NMDA Receptor Polymorphism,1
+NR4A2 Genetic Polymorphisms,1
+NRGN Genetic Polymorphisms,1
+OXTR polymorphism,1
+PRNP Polymorphism (M129V),1
+SCN2A Genetic Polymorphisms,1
+SLC39A8,1
+TCF4 rs2958182,2
+TNF-α Polymorphism (-1031T/C),1
+TRAX Gene SNPs,1
+ZNF804A Polymorphism,2
+Specialised SNPs,6
+DAT 3'UTR VNTR,1
+DBH'5 -Ins/Del Distributions,1
+Deletion Burden,1
+MiRSNPs,1
+S100B gene polymorphisms,1
+SNPs at the 22q11.2 region,1
+Specific SNPs (rs IDs),20
+SNP CC1a rs1049437,1
+SNP CCS3 rs2461491,1
+SNP rs707132,1
+SNP rs737865,2
+SNP rs834830,1
+SNP rs1006737,2
+SNP rs1011313,1
+SNP rs1108580,1
+SNP rs1150114,1
+SNP rs1150143,1
+SNP rs1264323,1
+SNP rs1702294,1
+SNP rs2018916,1
+SNP rs2175263,1
+SNP rs2267641,1
+SNP rs2473938,1
+SNP rs3019332,1
+SNP rs3131296,1
+SNP rs3800373,1
+SNP rs4275659,1
+SNP rs4906844,1
+SNP rs6466056,1
+SNP rs6904071,1
+SNP rs6932590,1
+SNP rs7990916,1
+SNP rs8098760,1
+SNP rs9404453,1
+SNP rs9398171,1
+SNP rs9960767,3
+SNP rs10189857,1
+SNP rs11156875,1
+SNP rs11663602,1
+SNP rs11885093,1
+SNP rs12670234,1
+SNP rs12807809,2
+SNP rs13107325,1
+SNP rs13219354,1
+SNP rs17086492,1
+SNP rs17795324,1
+Schizophrenia Polygenic Risk,24
+Ultrarare Constrained Variants (URCVs),1
+Inflammation and Immune System,96
+Immune Response and Antibodies,7
+Candida Albicans (IgG Antibodies),1
+IgA Responses to Noxious/Protective TRYCATs (IgA NOX_PRO),2
+IgA to Gram-Negative Bacteria,2
+IgM Antibody,3
+Immune System,10
+Immune Activation Index,1
+Immune Dysfunction,3
+Interferon,2
+White Blood Cells,2
+Inflammation,68
+Adhesion Molecules,6
+CR3,1
+ICAM-1,3
+LFA1,1
+MADCAM,1
+NCAD,1
+P-Selectin (PSEL),2
+Selectin Levels,1
+VCAM-1,4
+Cell Types and Counts,11
+Basophils,1
+Eosinophils,1
+Leukocyte,4
+Lymphocyte,8
+Monocyte,4
+Neutrophils,8
+Chemokines,11
+CXCL6,1
+CXCL11,1
+Eotaxin,8
+GROα,3
+IP-10/CXCL10,4
+MCP-1,4
+MCP-3,1
+MCP-4,1
+MIG/CXCL9,1
+MIP-1α,2
+MIP-1β,2
+MIP-3α,1
+RANTES,1
+Cytokines and Growth Factors,60
+APRIL,1
+BAFF,1
+Epidermal Growth Factor (EGF),1
+GM-CSF,1
+Growth Differentiation Factor-15 (GDF-15),1
+IFNα,1
+IFN-γ,9
+IGF-1,1
+IL-1α,2
+IL-1β,5
+IL-2,1
+IL-4,7
+IL-5,1
+IL-6,19
+IL-8,17
+IL-10,14
+IL-12,2
+IL-13,1
+IL-17A,1
+IL-18,3
+Vascular Endothelial Growth Factor (VEGF),4
+TRAIL,1
+Transforming Growth Factor β1 (TGF-β1),1
+Tumor Necrosis Factor,15
+FGF-5,1
+Other Immune and Inflammatory Markers,26
+A2M (Alpha-2-Macroglobulin),2
+BD-1,2
+BD-2,2
+C-Reactive Protein,22
+Chitinase-3-like Protein 1 (YKL-40),1
+Dickkopf-Related Protein 1 (DKK1),1
+ENO2,1
+Furin,1
+GFAP,1
+High Mobility Group Box 1 (HMGB1),1
+HNP-13,2
+JAMA,1
+Kappa (KOR),1
+Monocyte Chemoattractant Protein 1 (MCP-1),1
+Mu (MOR),1
+SAA3,1
+Serum Amyloid A (SAA),1
+sIL-2R,1
+SDF-1α,1
+TLR4 Expression on CD14+Monocytes,1
+Senescence-Associated Secretory Phenotype (SASP) Components,1
+Diniz et al. SASP 11 Components,1
+SenMayo 35 Components,1
+TGN SASP 36 Components,1
+Matrix Metalloproteinase 9 (MMP-9),2
+Systemic Immune-Inﬂammation Index,2
+Infection,24
+Covid-19 Infection,4
+Cytomegalovirus (CMV),4
+Herpes Simplex Virus Type 1 (HSV-1),10
+Herpes Simplex Virus Type 2 (HSV-2),1
+HIV Status,1
+In Utero Influenza and Toxoplasmosis,1
+Maternal Reproductive Infection,2
+Pneumonia,1
+Toxoplasma Gondii Antibodies,4
+Internal and Subjective Processes,53
+Coping Strategies,2
+Adaptive Coping,2
+Approach Coping,1
+Avoidance Coping,1
+Maladaptive Coping,2
+Inhibitory Control,4
+Inhibited Temperament,1
+Proactive Inhibition,1
+Reactive Inhibition,1
+Motivation,17
+Achievement Motivation,1
+Autonomous Motivation,2
+Extrinsic Motivation,1
+Incentive Motivation,2
+Intrinsic Motivation,2
+Anomalous Self-Experience,1
+Anticipatory and Consummatory Pleasure,3
+Attributional Biases,2
+Defeatist Performance Beliefs,3
+Delay Discounting,2
+Effort Discounting,1
+Empathy,5
+External Regulation,1
+Fairness/Reciprocity Value,1
+Humour Perception,1
+Introjected Regulation,1
+Irony Understanding,1
+Loss Aversion,1
+Moral Competency,1
+Moral Judgement,1
+Negotiation Ability,1
+Nonturbulance,1
+Personality Traits,3
+Pleasantness and Arousal Ratings,2
+Resilience,3
+Responsibility,1
+Risk Aversion,1
+Satisfaction with Life,1
+Self-Awareness,1
+Self-Depreciation,1
+Self-Efficacy,3
+Self-Esteem,4
+Self-Expectation of Goal Attainment,1
+Submissiveness/Persistence,1
+Metabolic,137
+Blood Pressure,19
+Diastolic Pressure,7
+Hypertension,7
+Systolic Pressure,8
+Body Composition,121
+Abdominal obesity,5
+BMI,110
+Height,4
+Muscle Mass,1
+Obesity,6
+Waist Circumference,19
+Weight,15
+Diet,3
+Adherence to Mediterranean Diet (aMED),2
+Nutrition Status,1
+Exercise,10
+Aerobic Fitness,3
+Number of Daily Steps Taken,3
+Physical Activity,6
+Sedentary Behaviour,4
+Glucose-Insulin Homeostasis,33
+Diabetes,12
+Fasting Blood Glucose,15
+Glucose Levels,2
+Glucose Tolerance (Impaired),2
+Glycosylated Hemoglobin (HbA1c) Levels,5
+Hyperglycaemia,2
+Insulin Levels,3
+Insulin Resistance,1
+Lipid,30
+Apolipoprotein A1 (ApoA1),3
+Apolipoprotein B (ApoB),3
+Cholesterol (CHO),15
+Cholesterol (HDL-C),26
+Cholesterol (LDL-C),16
+Hypolipidemia,1
+Lipid Metabolism,1
+Non-High-Density Lipoprotein Cholesterol,1
+Triglycerides,23
+Metabolic Syndrome,12
+Metabolic Disorder,1
+Metabolic Disturbance,2
+Metabolic Risk Factors,3
+Other Biomarkers,36
+Intestinal Mycobiota,1
+Aspergillus,1
+Purpureocillium,1
+Metabolites (Cerebrospinal Fluid),2
+Acanthicifoline,1
+Acetylene Dicarboxylate,1
+Athamantin,1
+Citric Acid,1
+DDQ,1
+Deoxymiroestrol,1
+Guvacoline,1
+Lasiocarpine,1
+Phenolphthalein,1
+Pyriculol,1
+RRG,1
+TAC,1
+Microbiome,7
+Gut Microbiome-Derived Metabolites,3
+Intestinal Flora,1
+Oropharyngeal Microbiome,1
+Short-Chain Fatty Acid (SCFA),1
+Tyrosine Biosynthesis,2
+Neurodegeneration/Exosomes,6
+ADE-Aβ40,1
+ADE-Aβ42,1
+Astrocyte-Derived Exosomes,2
+Neuron-Derived Exosomes,1
+Olfactory Neuroepithelium Cells Proliferation,1
+Phosphorylated Tau (p-tau181),1
+S100 Calcium-Binding Protein B (S100B),3
+Oxidation,23
+SOD Activity,7
+CuZn-Superoxide Dismutase (CuZn-SOD) Activity,2
+Manganese Superoxide Dismutase (Mn-SOD) Activity,1
+Total Superoxide Dismutase (SOD) Activity,1
+Superoxide Dismutase-1 (SOD1),1
+"Antioxidant Enzyme (SOD, Mn-SOD and CuZn-SOD)",4
+Glutathione (GSH),5
+Glutathione Peroxidase 4,1
+Malondialdehyde (MDA),5
+Manganese Superoxide Dismutase (MnSOD),2
+Oxidative Stress (Composite/Index),12
+Paraoxonase 1,1
+Plasma Malondialdehyde,1
+Plasma Silent Information Regulator 1 (SIRT1),2
+Protein Carbonyl Content (PCC),1
+Sirtuin3 (Sirt3),1
+Thiobarbituric Acid Reactive Substances (TBARS),2
+TRPV1,1
+Physical Health,78
+Obstetric Complications,9
+Birth Weight,1
+Complications During Pregnancy,2
+Olfactory,11
+Odor Identification,4
+Odor Naming and Interpretation,3
+Olfactory Deﬁcits,3
+Physical Comorbidity,49
+Brain Injury,1
+Movement Disorder,21
+Motor,8
+Anticipation of Movement,1
+Gait Control,1
+Grip Strength,2
+Infant Motor Development,1
+Socio-Motor Performance,1
+Psychomotor Retardation,1
+Balance,1
+Involuntary Movements,1
+Motor Abnormalities,2
+Primitive Reflexes,1
+Psychomotor Retardation Index (PMRI),1
+Psychomotor Poverty,2
+Tardive Akathisia,1
+Tardive Dyskinesia,7
+Asthma Severity,1
+Carotid Intima-Media Thickness,1
+Fatigue,2
+Frailty/History of Falls,4
+Hearing Problems,1
+Heart Disease,2
+Mitochondrial Dysfunction,1
+Narcolepsy,1
+Retinal Vascular Caliber,1
+Somatic Concern,1
+Vision Problems,1
+Sleep,12
+Circadian Rhythm,1
+Insomnia Severity,3
+Sleep Duration,5
+Sleep Efficiency,4
+Sleep Latency,3
+Sleep Spindle Density,2
+"Sleep Stages (Stage 1, Stage 2, REM Duration)",3
+Slow Wave Sleep (SWS),3
+Menopause,1
+Renal Function,1
+Sexual Activity,1
+Sun Exposure,1
+Psychopathology,993
+Emotions,19
+Activation (Heightened Emotional State),5
+Emotion Inference Questionnaire,1
+Hopelessness,1
+Loneliness,2
+"Momentary Moods (Anxious, Happy, Relaxed, Sad)",3
+Sadness,1
+Stress,3
+Happiness,1
+Illness Characteristics,549
+Clinical Stage,90
+Chronicity,3
+First Episode,6
+Relapse,11
+Remission Status,39
+Treatment Resistance,15
+Illness Duration,483
+Age at Onset,241
+Age of First Hospitalisation,21
+Duration of Prodrome Period,2
+Duration of Untreated Psychosis,85
+Time Since Diagnosis,1
+Time Since First Hospitalisation,1
+Patient Status,4
+Inpatient,2
+Outpatient,3
+Specific Schizophrenia Diagnosis,24
+Kraepelinian Schizophrenia,1
+Schizoaffective Subtype,4
+Disease Course,8
+Number of Psychotic Episodes,17
+Recovery Stage,7
+Insight,66
+Awareness of Mental Disorder,15
+Awareness of the Consequences of Mental Disorder,5
+Awareness of the Effects of Medication,5
+Cognitive Insight,13
+Insight into Illness,41
+Subjective Cognitive Complaints,8
+Mood and Anxiety,179
+Affective Deficits,4
+Affective Symptoms,14
+Anxiety,30
+Depressive Symptoms,157
+Manic Symptoms,17
+Psychiatric Comorbidity,29
+Antisocial Personality Disorder,1
+Alzheimer's or Dementia,2
+Attention Deficit/Hyperactivity Disorder,1
+Autistic Features (PAUSS),2
+Obsessive Compulsive Disorder,5
+Obsessive Compulsive Symptoms,10
+Psychopathy,2
+PTSD,3
+Schizotypal PD,2
+Social Anxiety,1
+Social and Communication Difficulties,21
+Active Social Avoidance,3
+Asocial Beliefs,3
+Hostility,3
+Hostility-Suspicion,2
+Interpersonal Relationship Disturbances,4
+Lack of Spontaneity and Flow of Conversation,2
+Poor Rapport,2
+Social Exclusion,1
+Social Isolation,4
+Suicidality/Self-Harm,28
+Current,5
+Lifetime,3
+Past Self-Harm,1
+Suicidal Ideation,15
+Suicide Attempts,17
+Symptoms,756
+Disorganised Symptoms,58
+Disorganisation Symptoms,34
+Formal Thought Disorder,21
+Inappropriate Affect,2
+Negative Symptoms,589
+Anhedonia,16
+Physical Anhedonia,3
+Social Anhedonia,3
+Alexithymia,5
+Alogia,9
+Amotivation,4
+Anergia,2
+Apathy,9
+Avolition,9
+Blunted Affect,10
+Deficit Syndrome,9
+Disinterest/Interest,1
+Emotional Withdrawal,1
+Expressive Deficit,8
+Flat Affect,4
+Negative PANSS Score,174
+Poverty Symptoms,4
+Positive Symptoms,552
+Auditory Verbal Hallucinations,4
+Bizarre Behaviour,2
+Delusions,13
+Excitative Symptoms,6
+Hallucinations,15
+Magical Ideation,1
+Olfactory Hallucinations,1
+Ideas and Delusions of Reference,2
+Positive PANSS Score,172
+Positive Thought Disorder,5
+Psychotic Dimension,3
+Reality Distortion Symptom,6
+Anomalous Self-Experiences,1
+Behavioural Deviance,2
+Disinhibition,1
+General Psychopathology (PANSS),218
+Severity of Psychotic Symptoms,287
+Violent Behaviours,18
+Aggression,4
+Committed homicide,1
+History of violence,7
+Proneness to violence,3
+Violence,14
+Cognitive Attentional Syndrome,1
+Cognitive Endophenotypes,1
+Impulsivity,1
+Inter-Individual Variability,1
+Internalised Stigma of Mental Illness,7
+Jumping to Conclusions,4
+Mental State Attribution,1
+Mental Well-Being,3
+Signalling Molecules,86
+Endocannabinoid system,2
+Cannabinoid 1 Receptor Availability,1
+Diacylglycerol Lipase Expression,1
+Fatty Acid Amide Hydrolase Expression,1
+Monoacylglycerol Lipase Expression,1
+Peripheral N-acyl Phosphatidylethanolamine Phospholipase Expression,1
+Hormones,47
+Cortisol,6
+Afternoon Cortisol Levels,1
+Cortisol Awakening Response,1
+Cortisol Levels During the Day,1
+Post-Dexamethasone Cortisol,1
+Insulin-Like Growth Factor (IGF) System,2
+IGFBP-1,1
+IGFBP-3,1
+IGFBP-7,1
+Neurotrophic Factors,26
+Glial Cell-Line Derived Neurotrophic Factor (GDNF),2
+Nerve Growth Factor (NGF-β),1
+Serum BDNF,24
+Sex Hormones,2
+Estradiol Levels,2
+Follicle Stimulating Hormone (FSH) Levels,1
+Luteinising Hormone (LH) Levels,1
+Progesterone Levels,1
+Testosterone Levels,1
+Thyroid Hormones,6
+Free Thyroxine Levels,4
+Thyroid Stimulating Hormone (TSH) Levels,4
+Total Triiodothyronine,2
+Free Triiodothyronine,2
+Total Thyroxine,2
+Arginine Vasopressin (AVP),1
+DHEA-S,1
+Erythropoietin (EPO),1
+Estrone 3-Sulfate,1
+HMW Adiponectin,1
+Leptin,1
+Plasma Oxytocin,4
+Prolactin Levels,5
+Plasma Vasopressin Level,1
+Neurotransmitter,51
+5-HT,1
+5-Hydroxyindoleacetic Acid (5-HIAA),1
+CB R-5-HT R-HET Expression,1
+CHRM1 Sequence,1
+D2 and D3 Binding Potential,1
+Extrastriatal Dopamine Levels,2
+GABA Receptor Function,1
+GABA Concentration,5
+Glutamate and Glutamine Levels,7
+Glutamate Levels,6
+Homovanillic Acid Level,3
+Lipid Composition of RBC Membrane,1
+N-methyl-D-aspartate (NMDA) Receptor Dysfunction,2
+NMDAR Co-Agonists,1
+Orexin-A Levels,3
+Plasma 3-methoxy- 4-hydroxyphenylglycol (MHPG),1
+Plasma Neuronal Pentraxins (NPTXs) Levels,1
+Serotonin2A Binding,2
+Serotonin (5-HT) Levels (Cerebrospinal Fluid),1
+Serum Neuropeptides,1
+Short Interval Intracortical Inhibition (SICI) - GABAergic Inhibition,1
+Synaptosomal-Associated Protein (SNAP)-25 and Synaptotagmin (SYT)1,1
+Synaptic Density,1
+Synaptic Pruning,1
+Tryptophan Catabolites,7
+3-Hydroxy Kynurenine,2
+Anthranilic Acid,1
+Kynurenic Acid,3
+Quinolinic Acid,2
+Picolinic Acid,1
+Tryptophan,2
+Proline,1
+Social,115
+Relationships,76
+Marital Status,64
+Non-Familial Relationships,2
+Number of Friends and Family,3
+Partnership,2
+Relationship Status,4
+Relationship Perception,1
+Relationships with Families,1
+Romantic Relationships,1
+"Authority/Respect (Respect for Authority, Tradition, and Hierarchy)",1
+Cohabiting with Children,2
+Household Integration,2
+In-Group Loyalty,1
+Social Adjustment,8
+Social Competence,5
+Social Contacts,6
+Social Desirability,2
+Social Performance,6
+Social Skills,10
+Social Support,2
+Social Quality of Life,7
+Stressful Life Events,34
+ACEs,31
+Childhood Adversity,6
+Childhood Trauma,24
+Early Trauma,7
+Emotional Abuse,1
+Emotional Neglect,4
+Grew Up with Both Parents,1
+Physical Abuse,1
+Physical Neglect,1
+Sexual Abuse,1
+Childhood Issues,2
+Delinquency,1
+Social Problems,1
+Lifetime Trauma,1
+Political Violence,1
+Recent Stressful Events,1
+Substance Use,230
+Alcohol,70
+Alcohol Abuse,4
+Alcohol Consumption (Current),17
+Alcohol Consumption (Historical),12
+Alcohol Dependence,7
+Alcohol Use Disorder,2
+Consumption Prior to Onset,1
+Consumption After Onset,1
+Cannabis,81
+Cannabis Related Shape Differences in Brain,1
+In Globus Pallidus,1
+In Striatum,1
+In Thalamus,1
+Age of Cannabis Use,10
+Cannabis Use (Current),34
+Cannabis Use (Historical),22
+Cannabis Use Disorder,3
+Cannabis Use Pattern,9
+Cannabis Use Previous 3 Months,2
+Cocaine,7
+Cocaine Dependence,1
+Cocaine Use (Current),1
+Cocaine Use (Historical),2
+Tobacco,132
+Smoking,122
+Smoking (Current),58
+Smoking (Historical),19
+Smoking Per Day,5
+Nicotine (Smoke/Snuff),4
+Nicotine Dependence,9
+Tobacco Use Disorder,5
+Substance Use (Current),4
+Substance Use (Historical),9
+Caffeine,4
+Polysubstance Use,6
+Stimulant Dependence,3
+Treatment Characteristics,565
+Hospitalisation,105
+Duration of Hospital Stay,37
+Hospitalised vs Outpatient,11
+Number of Admissions,48
+Rehospitalisation,2
+Voluntary or Involuntary Admission,3
+Medication,509
+Anticholinergic Medication,33
+Anticholinergic Activity,3
+Anticholinergic Burden of Psychiatric Medications,7
+Anticholinergic Cognitive Burden,10
+Antipsychotic Medication,495
+Adverse Effects of Antipsychotics,30
+Akathisia,3
+Anticholinergic Burden,9
+Extrapyramidal Side Effect,13
+Parkinsonism,6
+Antipsychotic Dose,332
+Antipsychotic (Chlorpromazine Equivalent),300
+Antipsychotic (Olanzapine Equivalant),5
+Dopaminergic Burden (CPZ eq),1
+Antipsychotic Type,27
+Clozapine Use,20
+Change in Clozapine Dose,1
+Clozapine Plasmatic Level,1
+N-desmethylclozapine Level,1
+Olanzapine Use,8
+Risperidone Use,4
+Antipsychotic Responders,3
+Antipsychotic Treatment Duration,27
+Long Acting Injectable (LAI),2
+Number of Antipsychotics Taken,6
+Any Psychotropic Medication,57
+Antidepressant,27
+Anticonvulsants,7
+Benzodiazepine,30
+Benzodiazepine Equivalents,17
+Benzodiazepine Long Term Administration,2
+Benzodiazepine Use (Current),4
+Lithium,7
+Mood Stabilisers,13
+Nalorphine,1
+Tranquilliser Use,3
+Antiparkinsonian Medication,7
+Nocodazole,1
+Polypharmacy,13
+Tetracaine,1
+Treatment Attitude,22
+Compassionate and Empathic Care,1
+Medication Attitudes,2
+Service Engagement with MH Services,2
+Treatment Adherence,17
+Treatment History,18
+Antipsychotic Free,2
+Early Specialised Intervention Treatment,1
+History of ECT,5
+Lifetime Antipsychotic Exposure,5
+Long-Term Care Utilisation,2
+Psychotherapy Past,1
+Utilisation of Healthcare,1
+Decision Making Capacity,2
+Treatment Duration,2
+Treatment Initiation,1
